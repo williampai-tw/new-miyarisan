@@ -12,10 +12,10 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chiron+GoRound+TC:wght@400;500;700;900&family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@600;700;900&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chiron+GoRound+TC:wght@400;700;900&family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@600;700;900&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap">
 
-  <script type="module" crossorigin src="/assets/main-BHoMHBsZ.js"></script>
-  <link rel="stylesheet" crossorigin href="/assets/main-CXBpXkEe.css">
+  <script type="module" crossorigin src="/assets/main-CUc97qEO.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/main-DGRA3biU.css">
 </head>
 <!-- 醫療酪酸菌頁｜文案：文案全集第 3 節｜區塊順序同設計簡報第 4 節（C1–C10）
      圖片目前都是素材預留框（.ph，樣式：components/asset-placeholder.css），框內標了素材編號、比例尺寸與建議畫面 -->
@@ -198,11 +198,11 @@
             <stop offset="1" stop-color="#C9B2E6"/>
           </linearGradient>
         </defs>
-        <circle cx="250" cy="250" r="222" stroke-width="44" stroke="url(#cbm-ring-grad)"/>
+        <circle cx="250" cy="250" r="239" stroke-width="22" stroke="url(#cbm-ring-grad)"/><!-- 粗度 44 → 22（2026-11 使用者指示減半）；r 239＝外緣貼齊 SVG 邊，內緣貼白圈的位置由 hero.css 計算 -->
       </svg>
       <div class="cbm-hero__strain" role="img" aria-label="CBM588 酪酸菌菌株">
-        <!-- 襯底：細胞流體氛圍（純 CSS）＝慢轉的柔光流、斜向排列的小囊泡 pattern、往上飄的微粒 -->
-        <div class="cbm-hero__fluid" aria-hidden="true"><span class="cbm-hero__fluid-flow"></span><span class="cbm-hero__fluid-vesicle"></span><span class="cbm-hero__fluid-dust"></span></div>
+        <!-- 襯底：細胞流體氛圍（純 CSS）＝慢轉的柔光流、中央白光（讓 multiply 疊上的細胞不那麼深）、斜向排列的小囊泡 pattern、往上飄的微粒 -->
+        <div class="cbm-hero__fluid" aria-hidden="true"><span class="cbm-hero__fluid-flow"></span><span class="cbm-hero__fluid-glow"></span><span class="cbm-hero__fluid-vesicle"></span><span class="cbm-hero__fluid-dust"></span></div>
         <!-- 五階段輪播（圖片底色已轉白，CSS 用 multiply 疊上，襯底會透過菌體玻璃殼）：第一張帶 is-active；data-interval 改了要同步 hero.css 的說明 -->
         <div class="cbm-hero__slides" data-slideshow data-interval="5000" aria-hidden="true">
           <picture><source type="image/webp" srcset="/assets/strain-stage1-B4hSmn1Z.webp"><img class="cbm-hero__slide is-active" src="/assets/strain-stage1-BSXy-f4d.jpg" alt="" width="1260" height="1260" fetchpriority="high"></picture>
@@ -234,11 +234,12 @@
   </div>
 </section>
 
-    <!-- CBM588 信任列｜文案：文案全集 3.2｜樣式：components/trust-bar.css（兩行版：主文字＋副文字） -->
+    <!-- CBM588 信任列｜文案：文案全集 3.2｜樣式：components/trust-bar.css（兩行版：主文字＋副文字） 
+     依客戶修改稿（2026-11，Google 簡報 p.8）：「耐抗生素無礙」→「具抗生素耐受性」 -->
 <section class="trust-bar trust-bar--overlap container" aria-label="CBM588 菌株特點">
   <div class="trust-bar__item"><svg class="icon" aria-hidden="true"><use href="#i-strain"/></svg><div class="trust-bar__text"><span>菌株層級精確</span><small>可追溯試驗</small></div></div>
   <div class="trust-bar__item"><svg class="icon" aria-hidden="true"><use href="#i-shield"/></svg><div class="trust-bar__text"><span>胃酸pH 1.4 可存活</span><small>芽孢耐胃酸</small></div></div>
-  <div class="trust-bar__item"><svg class="icon" aria-hidden="true"><use href="#i-capsule"/></svg><div class="trust-bar__text"><span>耐抗生素無礙</span><small>療程中不失效</small></div></div>
+  <div class="trust-bar__item"><svg class="icon" aria-hidden="true"><use href="#i-capsule"/></svg><div class="trust-bar__text"><span>具抗生素耐受性</span><small>療程中不失效</small></div></div>
   <div class="trust-bar__item"><svg class="icon" aria-hidden="true"><use href="#i-thermo"/></svg><div class="trust-bar__text"><span>耐酸耐熱性佳</span><small>芽孢結構穩定</small></div></div>
 </section>
 
@@ -247,7 +248,8 @@
      三張小圖：01 DNA 螺旋環繞桿菌（crit-strain）／02 胃部剖面（crit-acid，原圖 16:9 已裁正方形）／03 玻璃資料板圖表（crit-clinical）
      同一區塊底部接滿版圓角橫幅，下一區（雙重優勢）往上疊入橫幅下緣。
      原稿 <em> 強調字（pH 1.4 環境、1940 年）改用 .text-mark 螢光底線；學名用 <i>。
-     < 1024：標題在上、三點在下 -->
+     < 1024：標題在上、三點在下 
+     依客戶修改稿（2026-11，Google 簡報 p.9）：03 內文改寫 -->
 <section class="cbm-criteria" id="criteria">
   <div class="container cbm-criteria__grid">
     <div class="cbm-criteria__head">
@@ -297,7 +299,7 @@
         <div class="cbm-criteria__body">
           <span class="cbm-criteria__num">03</span>
           <h3 class="cbm-criteria__title">人體臨床試驗數據</h3>
-          <p class="body">需要針對特定疾病、特定適應症，以人體受試者為基礎的臨床研究，而非僅著眼在體外或動物實驗層次。CBM588 在日本自 <em class="text-mark">1940 年</em>起被核准為處方藥，涵蓋兒科、中高齡等多項臨床試驗。</p>
+          <p class="body">需要針對特定疾病與適應症進行人體臨床研究，而非僅停留在體外或動物實驗層次。CBM588 在日本自 <em class="text-mark">1940 年</em>起便獲准為處方藥，並累積了涵蓋兒科、中高齡等族群的多項臨床試驗數據。</p>
         </div>
       </li>
     </ol>
@@ -319,7 +321,8 @@
     <!-- CBM588 雙重優勢｜文案：文案全集 3.5｜素材：CBM-DUAL-BUTYRATE、CBM-DUAL-SPORE
      版型：標題置中（背後英文裝飾大字），下方兩張大卡左右並排、中間一顆「×」圓章把兩種特性連起來；
      每張卡：上圖＋眉標（英文裝飾字，同全站 .eyebrow）＋標題＋內文＋重點標籤。往上疊入中段橫幅（大圓弧左上角）。
-     < 1024：兩張卡上下排，× 圓章移到兩卡之間 -->
+     < 1024：兩張卡上下排，× 圓章移到兩卡之間 
+     依客戶修改稿（2026-11，Google 簡報 p.10）：卡片 B 標題「待機觸發啟動機制」→「休眠防護，甦醒萌發」 -->
 <section class="cbm-features" id="features">
   <div class="container cbm-features__inner">
     <div class="cbm-features__head" data-reveal>
@@ -357,7 +360,7 @@
           <picture><source type="image/webp" srcset="/assets/dual-spore-D77fnkh-.webp"><img class="dual-card__img dual-card__img--spore" src="/assets/dual-spore-iDMqmmWl.jpg" alt="CBM588 芽孢剖面結構" width="1210" height="1210" loading="lazy" decoding="async"></picture>
         </div>
         <div class="dual-card__body">
-          <div class="dual-card__head"><span class="eyebrow">SPORE FORMING</span><h3 class="card__title">芽孢菌 — 待機觸發啟動機制</h3></div>
+          <div class="dual-card__head"><span class="eyebrow">SPORE FORMING</span><h3 class="card__title">芽孢菌 — 休眠防護，甦醒萌發</h3></div>
           <p class="body">CBM588 擁有獨特的「芽孢」結構，能順利通過 pH 1.4 的強酸胃環境，不畏胃酸與膽鹽的考驗。抵達結腸後偵測到特定化學訊號（如 L-丙胺酸），才啟動萌發，轉化為具備完整代謝活性的強效活菌。獨特的物理結構讓 CBM588 不需冷藏保存，即可確保活菌直達腸道，發揮守護力。</p>
           <div class="tag-list">
             <span class="tag-pill tag-pill--grey tag-pill--check"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>無需冷藏，室溫穩定保存</span>
@@ -434,14 +437,15 @@
   </div>
 </section>
 
-    <!-- CBM588 數據列｜文案：文案全集 3.7｜樣式：components/stats-band.css（和首頁共用） -->
+    <!-- CBM588 數據列｜文案：文案全集 3.7｜樣式：components/stats-band.css（和首頁共用） 
+     依客戶修改稿（2026-11，Google 簡報 p.11）：94% → 97%、77.8% → 80% -->
 <section class="stats-band">
   <div class="stats-band__deco" aria-hidden="true"></div>
   <div class="container stats-band__grid">
     <div class="stats-band__item"><span class="stats-band__key">SUBJECTS</span><span class="stats-band__value">600+</span><span class="stats-band__desc">功能性腸道症狀受試者</span></div>
-    <div class="stats-band__item"><span class="stats-band__key">ERADICATION</span><span class="stats-band__value">94%</span><span class="stats-band__desc"><i>H. pylori</i> 除菌成功率（+CBM588）</span></div>
+    <div class="stats-band__item"><span class="stats-band__key">ERADICATION</span><span class="stats-band__value">97%</span><span class="stats-band__desc"><i>H. pylori</i> 除菌成功率（+CBM588）</span></div>
     <div class="stats-band__item"><span class="stats-band__key">ADR RATE</span><span class="stats-band__value">2.9%</span><span class="stats-band__desc">抗生素腹瀉發生率</span></div>
-    <div class="stats-band__item"><span class="stats-band__key">CURE RATE</span><span class="stats-band__value">77.8%</span><span class="stats-band__desc">整腸症狀綜合治癒率</span></div>
+    <div class="stats-band__item"><span class="stats-band__key">CURE RATE</span><span class="stats-band__value">80%</span><span class="stats-band__desc">整腸症狀綜合治癒率</span></div>
   </div>
 </section>
 
@@ -450,7 +454,8 @@
        圖表 1 耐酸性：橫向長條圖（89%／18%／18%），進入畫面時由左往右長出（CSS：.is-visible）
        圖表 2 熱穩定性：資料表，每格數值下方加迷你長條（數值與單位照原稿，長條只是視覺輔助）
      圖註、表尾、說明照原稿保留，不可省略。
-     < 1024：上下堆疊（標題與三點在上、圖表在下） -->
+     < 1024：上下堆疊（標題與三點在上、圖表在下） 
+     依客戶修改稿（2026-11，Google 簡報 p.12）：耐酸耐熱性內文刪除「，為代表性趨勢比較」 -->
 <section class="cbm-stability" id="stability">
   <div class="container cbm-stability__grid">
     <div class="cbm-stability__head">
@@ -465,7 +470,7 @@
           <svg class="icon" aria-hidden="true"><use href="#i-thermo"/></svg>
           <div>
             <h3 class="cbm-points__title">耐酸耐熱性</h3>
-            <p class="body">芽孢形式在胃酸環境下展現出顯著較高的存活特性，乳酸菌在相同條件下存活率偏低，為代表性趨勢比較。</p>
+            <p class="body">芽孢形式在胃酸環境下展現出顯著較高的存活特性，乳酸菌在相同條件下存活率偏低。</p>
           </div>
         </li>
         <li class="cbm-points__item" data-reveal>

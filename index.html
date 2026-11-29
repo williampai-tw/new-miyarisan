@@ -12,10 +12,10 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chiron+GoRound+TC:wght@400;500;700;900&family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@600;700;900&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chiron+GoRound+TC:wght@400;700;900&family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@600;700;900&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap">
 
-  <script type="module" crossorigin src="/assets/main-BHoMHBsZ.js"></script>
-  <link rel="stylesheet" crossorigin href="/assets/main-CXBpXkEe.css">
+  <script type="module" crossorigin src="/assets/main-CUc97qEO.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/main-DGRA3biU.css">
 </head>
 <body>
   <!-- ==========================================================
@@ -171,14 +171,14 @@
 
 
   <main>
-    <!-- 首頁 Hero｜文案：文案全集 2.1｜圖位：hero/bn-home1~3（背景輪播）、product-box-bm -->
+    <!-- 首頁 Hero｜文案：文案全集 2.1｜圖位：hero/bn-beach、bn-sofa（背景輪播，2026-11 換圖，原 bn-home1~3）、product-box-bm -->
 <section class="home-hero">
   <!-- 背景輪播：增減 <img> 即可增減張數，第一張要帶 is-active；data-interval＝每張停留毫秒；
-       data-fx＝過場依序輪流（wipe-up 往上刷／circle 圓心擴散／diagonal 斜向刷開，樣式在 hero.css） -->
+       data-fx＝過場依序輪流（wipe-up 往上刷／circle 圓心擴散／diagonal 斜向刷開，樣式在 hero.css）；
+       過場和張數無關：只有兩張時三種過場仍會依序輪流（第 1 次換 wipe-up、第 2 次 circle、第 3 次 diagonal…） -->
   <div class="home-hero__bg" aria-hidden="true" data-slideshow data-interval="6000" data-fx="wipe-up circle diagonal">
-    <picture><source type="image/webp" srcset="/assets/bn-home1-BjITPPez.webp"><img class="home-hero__slide is-active" src="/assets/bn-home1-BO5TF43r.jpg" alt="" fetchpriority="high"></picture>
-    <picture><source type="image/webp" srcset="/assets/bn-home2-Dug_M7yF.webp"><img class="home-hero__slide" src="/assets/bn-home2-B6vef12z.jpg" alt="" decoding="async"></picture>
-    <picture><source type="image/webp" srcset="/assets/bn-home3-PeyNrpA3.webp"><img class="home-hero__slide" src="/assets/bn-home3-BuCkIzU1.jpg" alt="" decoding="async"></picture>
+    <picture><source type="image/webp" srcset="/assets/bn-beach-BOaHJpJX.webp"><img class="home-hero__slide is-active" src="/assets/bn-beach-C5Wd2W9L.jpg" alt="" fetchpriority="high"></picture>
+    <picture><source type="image/webp" srcset="/assets/bn-sofa-DV0Kd7Ap.webp"><img class="home-hero__slide" src="/assets/bn-sofa-utWdWYw_.jpg" alt="" decoding="async"></picture>
   </div>
 
   <div class="home-hero__grid">
@@ -205,22 +205,10 @@
 
   <!-- 右下角產品（以 banner 定位） -->
   <div class="home-hero__visual">
-    <!-- 裝飾粗框圓：呼應包裝上的圓圈，桃紅→黃橘漸層，低透明度 -->
-    <svg class="home-hero__rings" viewBox="0 0 500 500" aria-hidden="true">
-      <defs>
-        <linearGradient id="hero-ring-grad" x1="0" y1="1" x2="1" y2="0">
-          <stop offset="0" stop-color="#BB0138"/>
-          <stop offset=".45" stop-color="#E5368D"/>
-          <stop offset=".8" stop-color="#FF8A3D"/>
-          <stop offset="1" stop-color="#FFC23D"/>
-        </linearGradient>
-      </defs>
-      <circle cx="250" cy="250" r="222" stroke-width="44" stroke="url(#hero-ring-grad)"/>
-    </svg>
-
+    <!-- 依使用者指示（2026-11）：拿掉產品後方的裝飾粗框圓；產品改用醫療級益生菌紅盒（product/pack-small，同解決方案區的小包裝） -->
     <div class="home-hero__floor" aria-hidden="true"></div>
-    <picture><source type="image/webp" srcset="/assets/product-box-bm-BGV_kCBo.webp"><img class="home-hero__product" src="/assets/product-box-bm-mIUb-qL9.png" alt="妙利散 BM 產品"></picture>
-    <!-- 鳥居：從徽章後方長出（疊在產品上、徽章下） -->
+    <picture><source type="image/webp" srcset="/assets/pack-small-BLSab3fW.webp"><img class="home-hero__product" src="/assets/pack-small-BBuFS2m5.png" alt="妙利散 BM 產品" width="1000" height="461"></picture>
+    <!-- 鳥居：從徽章後方長出（疊在產品上、徽章下）。依使用者指示暫時隱藏（hero.css .home-hero__torii display: none），要恢復拿掉那行即可 -->
     <svg class="home-hero__torii" viewBox="0 0 160 140" aria-hidden="true">
       <defs>
         <linearGradient id="torii-red" x1="0" y1="0" x2="0" y2="1">
@@ -321,10 +309,11 @@
       <div class="home-solution__head" data-reveal>
         <div class="bg-word-heading">
           <span class="bg-word" aria-hidden="true">SOLUTION</span>
-          <h2 class="h2"><span class="text-grad">妙利散®</span> 醫療級益生菌<br>研究實證平衡腸道菌群</h2>
+          <!-- 2026-11 依客戶修改稿（Google 簡報 p.2）：® 縮小上移；70 年 → 80 年 -->
+          <h2 class="h2"><span class="text-grad">妙利散<sup class="reg">®</sup></span> 醫療級益生菌<br>研究實證平衡腸道菌群</h2>
         </div>
         <hr class="home-solution__rule">
-        <p class="lead">好的益生菌，關鍵在菌株。每個人需求不同，選對菌株才會有效。妙利散採用日本獨家 CBM588 宮入菌株，70 年以上臨床驗證，有效調整腸道環境。</p>
+        <p class="lead">好的益生菌，關鍵在菌株。每個人需求不同，選對菌株才會有效。妙利散採用日本獨家 CBM588 宮入菌株，80 年以上臨床驗證，有效調整腸道環境。</p>
       </div>
     </div>
 
@@ -427,7 +416,8 @@
         <span class="eyebrow">CRITERIA 02</span>
         <h3 class="choose-card__title">醫療通路規範</h3>
         <span class="choose-card__verdict"><span class="choose-card__check"><svg aria-hidden="true"><use href="#i-tick"/></svg></span>通路合格</span>
-        <p class="body">僅於正規醫療通路（醫院、藥局）流通，是判斷益生菌專業度的重要基礎。符合藥事管理相關規範，並接受完整的來源與流向管理。</p>
+        <!-- 2026-11 依客戶修改稿（Google 簡報 p.3）：（醫院、藥局）→（醫院、診所、藥局） -->
+        <p class="body">僅於正規醫療通路（醫院、診所、藥局）流通，是判斷益生菌專業度的重要基礎。符合藥事管理相關規範，並接受完整的來源與流向管理。</p>
       </article>
       <article class="card choose-card" data-reveal>
         <span class="eyebrow">CRITERIA 03</span>
@@ -540,6 +530,8 @@
 </section>
 
     <!-- 首頁 80 年科學實證時間軸｜文案：文案全集 2.9
+     依客戶修改稿（2026-11，Google 簡報 p.4–6）：1933 內文改句、1947 標題改「宮入菌剤研究所成立」、1960s 標題 ® 縮小上移。
+     依使用者指示（2026-11）：badge（.tag）移到標題上方（年份 → badge → 標題 → 內文）；
      時間軸改為可拖曳的橫向 slider（一次約 2.5 張），每個時間點左側一張拍立得風格照片（素材 timeline1~4.png）
      Slider 用 Swiper 套件（JS：src/js/timeline-swiper.js）-->
 <section class="home-evidence" id="evidence">
@@ -569,7 +561,7 @@
         <div class="timeline__body">
         <span class="timeline__year">1933</span>
         <h3 class="timeline__title">宮入菌發現</h3>
-        <p class="timeline__desc"><i>Clostridium butyricum</i> MIYAIRI（宮入菌）是任職於千葉醫科大學（現千葉大學醫學院）的宮入近治博士（第一任校長）從人體糞便中發現是一種新型、強抗腐敗性厭氧性芽孢菌。</p>
+        <p class="timeline__desc"><i>Clostridium butyricum</i> MIYAIRI（宮入菌）是任職於千葉醫科大學（現千葉大學醫學院）的宮入近治博士（第一任校長）從人體糞便中發現，是一種新型、具強抗腐敗性的厭氧性芽孢菌。</p>
         </div>
       </li>
       <li class="swiper-slide timeline__item">
@@ -577,9 +569,9 @@
         <figure class="timeline__polaroid"><picture><source type="image/webp" srcset="/assets/1940-BbBtMawS.webp"><img src="/assets/1940-BAfzA_I9.jpg" alt="1940 年宮入菌工業化生產的工廠插畫" draggable="false"></picture></figure>
         <div class="timeline__body">
         <span class="timeline__year">1940</span>
+        <span class="tag">日本市場 #1</span>
         <h3 class="timeline__title">宮入菌生產</h3>
         <p class="timeline__desc">工業化生產正式開始。</p>
-        <span class="tag">日本市場 #1</span>
         </div>
       </li>
       <li class="swiper-slide timeline__item">
@@ -587,9 +579,9 @@
         <figure class="timeline__polaroid"><picture><source type="image/webp" srcset="/assets/1947-CalBJHZ5.webp"><img src="/assets/1947-CiqeZoBc.jpg" alt="1947 年宮入真菌病原體研究所的研究場景插畫" draggable="false"></picture></figure>
         <div class="timeline__body">
         <span class="timeline__year">1947</span>
-        <h3 class="timeline__title">宮入真菌病原體研究所成立</h3>
-        <p class="timeline__desc">CBM588 相關基礎與人體臨床研究陸續於國際期刊發表，涵蓋腸道菌相、免疫調節及耐熱耐酸特性，提供可重複驗證的科學實證。</p>
         <span class="tag">RCT 臨床研究支持</span>
+        <h3 class="timeline__title">宮入菌剤研究所成立</h3>
+        <p class="timeline__desc">CBM588 相關基礎與人體臨床研究陸續於國際期刊發表，涵蓋腸道菌相、免疫調節及耐熱耐酸特性，提供可重複驗證的科學實證。</p>
         </div>
       </li>
       <li class="swiper-slide timeline__item">
@@ -597,9 +589,9 @@
         <figure class="timeline__polaroid"><picture><source type="image/webp" srcset="/assets/1960s-CmQCt9Ce.webp"><img src="/assets/1960s-CUQf7xPb.jpg" alt="1960 年代妙利散引進台灣的插畫" draggable="false"></picture></figure>
         <div class="timeline__body">
         <span class="timeline__year">1960s</span>
-        <h3 class="timeline__title">妙利散® 正式引進台灣，<span class="nowrap">取得 OTC 藥字號</span></h3>
-        <p class="timeline__desc">妙利散® 通過台灣主管機關審核，取得 OTC 藥字號認證，納入醫療體系管理，成為台灣醫院與藥局正規流通的整腸藥品。</p>
         <span class="tag">台灣 OTC 認證</span>
+        <h3 class="timeline__title">妙利散<sup class="reg">®</sup> 正式引進台灣，<span class="nowrap">取得 OTC 藥字號</span></h3>
+        <p class="timeline__desc">妙利散® 通過台灣主管機關審核，取得 OTC 藥字號認證，納入醫療體系管理，成為台灣醫院與藥局正規流通的整腸藥品。</p>
         </div>
       </li>
     </ol>
