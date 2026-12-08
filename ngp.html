@@ -1,0 +1,770 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>次世代益生菌 NGP — 妙利散® MIYARISAN</title>
+  <!-- Favicon：沿用原站 miyarisan.com.tw 的 BM 圖示，重新向量化並加上圓角。
+     SVG 為主，PNG 給不支援 SVG 的瀏覽器；apple-touch-icon 保持方形（iOS 會自己裁圓角）。檔案放在 public/ -->
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chiron+GoRound+TC:wght@400;700;900&family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@600;700;900&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap">
+
+  <script type="module" crossorigin src="/assets/main-C3Oc0r3K.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/main-BJfjh3vg.css">
+</head>
+<!-- 次世代益生菌頁｜文案：文案全集第 4 節（4.1–4.10）｜版型節奏沿用醫療酪酸菌頁（Hero → 信任列 → 大圓弧往上疊的區塊 → 最後一區收 CTA）
+     圖片目前都是素材預留框（.ph，樣式：components/asset-placeholder.css），框內標了素材編號、比例尺寸與建議畫面；
+     正式圖到位後把 .ph 換成 <picture>，外層容器不動 -->
+<body class="page-ngp">
+  <!-- ==========================================================
+  Icon sprite：放在 <body> 最前面一次，各處用
+  <svg class="icon" style="--size:44px"><use href="#i-shield"/></svg>
+  每個 icon = 漸層實心（url(#grad-brand)）+ 白色細節線
+=========================================================== -->
+<svg class="sr-only" aria-hidden="true" focusable="false">
+  <defs>
+    <linearGradient id="grad-brand" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#BB0138"/>
+      <stop offset="1" stop-color="#E5368D"/>
+    </linearGradient>
+    <!-- 警告用深橘黃漸層（＝ tokens --c-warn-1 → --c-warn-2；SVG 內不能用 CSS 變數，改色要一起改） -->
+    <linearGradient id="grad-warn" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F5A50A"/>
+      <stop offset="1" stop-color="#DC5A0C"/>
+    </linearGradient>
+  </defs>
+
+  <!-- 警告：圓角實心三角＋白色驚嘆號（FAQ 網路販售警示） -->
+  <symbol id="i-warning" viewBox="0 0 24 24">
+    <path fill="url(#grad-warn)" d="M10.27 3.1a2 2 0 0 1 3.46 0l8.5 14.9A2 2 0 0 1 20.5 21h-17a2 2 0 0 1-1.73-3l8.5-14.9z"/>
+    <path fill="none" stroke="#fff" stroke-linecap="round" style="stroke-width:calc(var(--ic-sw,1.8) * 1.2)" d="M12 9v4.6 M12 17.3h.01"/>
+  </symbol>
+
+  <!-- 日本：富士山＋旭日（強調「日本」形象，用於日本原廠製造） -->
+  <symbol id="i-japan" viewBox="0 0 24 24">
+    <path fill="url(#grad-brand)" d="M17.6 2.2a3.6 3.6 0 1 1 0 7.2 3.6 3.6 0 0 1 0-7.2z M1.6 20.2 8.7 9.4c.7-1.1 2.2-1.1 2.9 0l.5.8.6-.6c.6-.6 1.6-.6 2.2.1l7.5 10.5c.4.6 0 1.3-.7 1.3H2.3c-.7 0-1.1-.8-.7-1.3z"/>
+    <path fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" style="stroke-width:var(--ic-sw,1.8)" d="M7.1 13.2l1.7 1 1.6-1.4 1.6 1.4 1.7-1.3 1.6 1.1"/>
+  </symbol>
+
+  <symbol id="i-shield" viewBox="0 0 24 24">
+    <path fill="url(#grad-brand)" d="M11.3 2.2a2 2 0 0 1 1.4 0l6.6 2.5a1.5 1.5 0 0 1 1 1.4V11c0 5-3.3 8.9-7.7 10.7a1.6 1.6 0 0 1-1.2 0C7 19.9 3.7 16 3.7 11V6.1a1.5 1.5 0 0 1 1-1.4z"/>
+    <path fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" style="stroke-width:var(--ic-sw,1.8)" d="M8.4 11.8l2.6 2.6 4.6-5"/>
+  </symbol>
+
+  <symbol id="i-hospital" viewBox="0 0 24 24">
+    <path fill="url(#grad-brand)" d="M7 2.5h10A2.5 2.5 0 0 1 19.5 5v14.5A1.5 1.5 0 0 1 18 21H6a1.5 1.5 0 0 1-1.5-1.5V5A2.5 2.5 0 0 1 7 2.5z"/>
+    <path fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" style="stroke-width:var(--ic-sw,1.8)" d="M12 6.5v5.5 M9.25 9.25h5.5 M10 21v-3.2a2 2 0 0 1 4 0V21"/>
+  </symbol>
+
+  <symbol id="i-flask" viewBox="0 0 24 24">
+    <path fill="url(#grad-brand)" d="M9 2h6a1.2 1.2 0 0 1 0 2.4h-.4v4.2l5.2 9.2a2.2 2.2 0 0 1-1.9 3.2H6.1a2.2 2.2 0 0 1-1.9-3.2l5.2-9.2V4.4H9A1.2 1.2 0 0 1 9 2z"/>
+    <path fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" style="stroke-width:var(--ic-sw,1.8)" d="M7.4 14.6h9.2 M10.5 17.8h.01 M13.8 17.2h.01"/>
+  </symbol>
+
+  <symbol id="i-capsule" viewBox="0 0 24 24">
+    <path fill="url(#grad-brand)" d="M10.2 20.4a5.2 5.2 0 0 1-7.4-7.4l6.5-6.5a5.2 5.2 0 0 1 7.4 7.4z M19 1.8l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8z"/>
+    <path fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" style="stroke-width:var(--ic-sw,1.8)" d="M6.1 9.7l7.9 7.9 M5.6 15.4l1.8-1.8"/>
+  </symbol>
+
+  <symbol id="i-award" viewBox="0 0 24 24">
+    <path fill="url(#grad-brand)" d="M12 1.8a6.6 6.6 0 1 1 0 13.2 6.6 6.6 0 0 1 0-13.2z M8 15.2l-1.5 5.9a.7.7 0 0 0 1 .8L12 19.8l4.5 2.1a.7.7 0 0 0 1-.8L16 15.2a8.4 8.4 0 0 1-8 0z"/>
+    <path fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" style="stroke-width:var(--ic-sw,1.8)" d="M9.3 8.5l1.8 1.8 3.6-3.6"/>
+  </symbol>
+
+  <symbol id="i-doc" viewBox="0 0 24 24">
+    <path fill="url(#grad-brand)" d="M7 2h7.6c.5 0 1 .2 1.4.6l3.4 3.4c.4.4.6.9.6 1.4V20a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2z"/>
+    <path fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" style="stroke-width:var(--ic-sw,1.8)" d="M8.5 12.5h7 M8.5 16h4.5 M14.5 2.5V6a1.5 1.5 0 0 0 1.5 1.5h3.5"/>
+  </symbol>
+
+  <symbol id="i-check" viewBox="0 0 24 24">
+    <path fill="url(#grad-brand)" d="M12 2.2a9.8 9.8 0 1 1 0 19.6 9.8 9.8 0 0 1 0-19.6z"/>
+    <path fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" style="stroke-width:var(--ic-sw,1.8)" d="M7.8 12.3l2.8 2.8 5.6-5.8"/>
+  </symbol>
+
+  <!-- 專利：證書＋圓形印章與緞帶（研發團隊「日本雙專利認證」） -->
+  <symbol id="i-patent" viewBox="0 0 24 24">
+    <path fill="url(#grad-brand)" d="M4 3.5h16a2 2 0 0 1 2 2v6.6a6 6 0 0 0-9.7 6.4H4a2 2 0 0 1-2-2v-11a2 2 0 0 1 2-2z M17.6 12.2a4.4 4.4 0 1 1 0 8.8 4.4 4.4 0 0 1 0-8.8z M15.5 20.6l-.9 2.7 3-1.1 3 1.1-.9-2.7z"/>
+    <path fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" style="stroke-width:var(--ic-sw,1.8)" d="M5.6 8h9 M5.6 11.6h5.4 M15.8 16.7l1.3 1.3 2.3-2.5"/>
+  </symbol>
+
+  <!-- 臨床研究：病歷夾＋長條圖（研發團隊「RCT 臨床研究支持」） -->
+  <symbol id="i-clinical" viewBox="0 0 24 24">
+    <path fill="url(#grad-brand)" d="M7 3.6h1.6a3.4 3.4 0 0 1 6.8 0H17a2 2 0 0 1 2 2V20a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V5.6a2 2 0 0 1 2-2z"/>
+    <path fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" style="stroke-width:var(--ic-sw,1.8)" d="M9.6 4.6h4.8 M8.8 17.6v-3 M12 17.6v-6.2 M15.2 17.6v-4.4"/>
+  </symbol>
+
+  <!-- 菌株：斜放的桿菌（cbm588「菌株層級精確」） -->
+  <symbol id="i-strain" viewBox="0 0 24 24">
+    <path fill="url(#grad-brand)" d="M15.6 3.3a5 5 0 0 1 5.1 5.1L8.4 20.7a5 5 0 0 1-7.1-7.1z"/>
+    <path fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" style="stroke-width:var(--ic-sw,1.8)" d="M7.6 12.8l1.4 1.4 M11 9.4l1.4 1.4 M14.4 6l1.4 1.4"/>
+  </symbol>
+
+  <!-- 溫度計（cbm588「耐酸耐熱性佳」） -->
+  <symbol id="i-thermo" viewBox="0 0 24 24">
+    <path fill="url(#grad-brand)" d="M12 1.8a3.4 3.4 0 0 1 3.4 3.4v8.3a5.4 5.4 0 1 1-6.8 0V5.2A3.4 3.4 0 0 1 12 1.8z"/>
+    <path fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" style="stroke-width:var(--ic-sw,1.8)" d="M12 6.4v8.4 M12 17.6h.01"/>
+  </symbol>
+
+  <!-- 湯匙＋粉末（NGP 存活比較圖「吃下去」） -->
+  <symbol id="i-spoon" viewBox="0 0 24 24">
+    <ellipse fill="url(#grad-brand)" cx="8.6" cy="15" rx="6.6" ry="4.6" transform="rotate(-28 8.6 15)"/>
+    <path fill="none" stroke="url(#grad-brand)" stroke-linecap="round" stroke-width="2.6" d="M13.4 11.6 21 4.4"/>
+    <path fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" style="stroke-width:var(--ic-sw,1.8)" d="M5 15.6c1.6-2.4 4.4-3.8 7.2-3.6 M12.4 4.6h.01 M15.2 2.8h.01 M10.2 2.4h.01"/>
+  </symbol>
+
+  <!-- 腸道：大腸外框＋小腸盤繞線（NGP 存活比較圖「腸道」） -->
+  <symbol id="i-gut" viewBox="0 0 24 24">
+    <path fill="url(#grad-brand)" d="M6.2 2.6h11.6a3.4 3.4 0 0 1 3.4 3.4v9.2a6.2 6.2 0 0 1-6.2 6.2h-1.4v-1.2a1.6 1.6 0 0 0-3.2 0v1.2H9A6.2 6.2 0 0 1 2.8 15.2V6a3.4 3.4 0 0 1 3.4-3.4z"/>
+    <path fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" style="stroke-width:var(--ic-sw,1.8)" d="M7.2 7.4h9.4a1.7 1.7 0 0 1 0 3.4H7.4a1.7 1.7 0 0 0 0 3.4h9.2a1.7 1.7 0 0 1 0 3.4"/>
+  </symbol>
+
+  <!-- 地圖定位點（購買通路：藥局地址） -->
+  <symbol id="i-pin" viewBox="0 0 24 24">
+    <path fill="url(#grad-brand)" d="M12 1.8a7.6 7.6 0 0 1 7.6 7.6c0 5.2-5.6 10.8-6.8 12a1.1 1.1 0 0 1-1.6 0c-1.2-1.2-6.8-6.8-6.8-12A7.6 7.6 0 0 1 12 1.8z"/>
+    <circle fill="none" stroke="#fff" cx="12" cy="9.4" r="2.6" style="stroke-width:var(--ic-sw,1.8)"/>
+  </symbol>
+
+  <!-- 電話（購買通路：藥局電話） -->
+  <symbol id="i-phone" viewBox="0 0 24 24">
+    <path fill="url(#grad-brand)" d="M7.2 2.2c.6 0 1.1.4 1.3 1l1.1 3.6c.2.6 0 1.2-.5 1.6L7.4 9.8a12.6 12.6 0 0 0 6.8 6.8l1.4-1.7c.4-.5 1-.7 1.6-.5l3.6 1.1c.6.2 1 .7 1 1.3v3a2 2 0 0 1-2.1 2C10.4 21.2 2.8 13.6 2.2 4.3a2 2 0 0 1 2-2.1z"/>
+  </symbol>
+
+  <!-- 商店（購買通路：連鎖通路卡） -->
+  <symbol id="i-store" viewBox="0 0 24 24">
+    <path fill="url(#grad-brand)" d="M4.6 2.8h14.8l2.2 5.6a3.2 3.2 0 0 1-5.4 2.6 3.2 3.2 0 0 1-4.2 0 3.2 3.2 0 0 1-4.2 0 3.2 3.2 0 0 1-5.4-2.6z M4.2 12.6a4.8 4.8 0 0 0 3.6-.4 4.8 4.8 0 0 0 4.2 0 4.8 4.8 0 0 0 4.2 0 4.8 4.8 0 0 0 3.6.4V20a1.4 1.4 0 0 1-1.4 1.4H5.6A1.4 1.4 0 0 1 4.2 20z"/>
+    <path fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" style="stroke-width:var(--ic-sw,1.8)" d="M10 21.2v-4a2 2 0 0 1 4 0v4"/>
+  </symbol>
+
+  <!-- 純線條勾勾（顏色、粗細由使用處的 CSS stroke 決定） -->
+  <symbol id="i-tick" viewBox="0 0 24 24">
+    <path d="M5 12.5l4.5 4.5L19 7.5"/>
+  </symbol>
+
+  <!-- 按鈕用 -->
+  <symbol id="i-arrow" viewBox="0 0 24 24">
+    <path d="M5 12h14 M13 6l6 6-6 6"/>
+  </symbol>
+
+  <!-- LINE 圖示：顏色可用 --line-fg（對話框）／--line-mark（LINE 字樣）覆寫，預設白底綠字（放在綠色按鈕上） -->
+  <symbol id="i-line" viewBox="0 0 24 24">
+    <path style="fill: var(--line-fg, #fff)" d="M12 3.5c5 0 9 3.2 9 7.2s-4 7.1-9 7.1c-.7 0-1.4-.1-2-.2l-3.6 2.3c-.4.3-.9-.1-.8-.5l.5-2.9C4.3 15.2 3 13.1 3 10.7c0-4 4-7.2 9-7.2z"/>
+    <path style="fill: none; stroke: var(--line-mark, #06C755)" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" d="M8 9.5v3h1.6 M11.3 9.5v3 M13.2 12.5v-3l2.2 3v-3"/>
+  </symbol>
+</svg>
+
+  <!-- 全站 Header｜文案：文案全集 1.1
+     平板以下（< 1024）選單收進漢堡按鈕，點開為全螢幕選單（JS：src/js/site-menu.js；樣式：site-header.css） -->
+<header class="site-header">
+  <div class="container site-header__inner">
+    <a class="site-header__logo" href="index.html">
+      <!-- 妙利散 MIYARISAN 主 Logo（素材：logo2.svg，已最佳化：只保留單一路徑，顏色改由 CSS 控制）
+     顏色跟著 CSS color 走（fill="currentColor"）：header 用 Logo 紅、footer 用白色
+     用法：在頁面寫 include 這個檔案，並傳入 class（例如 site-header__logo-svg） -->
+<svg class="logo site-header__logo-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 229.02 79.11" role="img" aria-label="妙利散® MIYARISAN"><path fill="currentColor" fill-rule="evenodd" d="M114.49,79.11C65.19,79.11,0,69.15,0,51.07c0-7.17,11.4-13.2,28.13-17.81-4.24-3.41-6.96-8.7-6.96-14.65C21.17,8.36,29.32,0,39.35,0s18.18,8.36,18.18,18.61c0,3.27-.83,6.35-2.28,9.03,19.23-2.99,40.63-4.61,59.24-4.61,47.65,0,114.52,9.48,114.52,28.04s-69.88,28.04-114.52,28.04ZM24.32,67.14h5.94l3.11-17.38,3.31,13.55-.04.14h.08l.9,3.69h3.74l5.43-16.43.99,16.43h5.47l-1.56-28.45h-5.75l-6.09,18.53-3.99-18.53h-6.18l-5.38,28.45ZM56.56,18.61c0-9.48-7.36-17.16-16.53-17.55v2.66c7.73.38,13.58,7.03,13.58,15.03s-5.75,13.64-13.01,14.54v-.99c6.54-.9,12.06-6.2,12.06-13.69s-5.8-13.96-13.3-13.96-13.64,6.28-13.64,13.96c0,6.66,4.89,12.92,11.79,13.6v.99c-7.44-.69-12.75-7.36-12.75-14.6,0-7.69,5.73-13.98,13.04-14.79V1.16c-8.75.81-15.65,8.29-15.65,17.45,0,9.72,7.72,17.64,17.21,17.64s17.21-7.92,17.21-17.64ZM59.66,38.69l-4.9,28.49h5.33l4.89-28.49h-5.32ZM83.53,38.69l-5.75,8.22-.26.38c-.29.42-.77,1.11-1.28,1.89-.17-.51-.36-1.08-.62-1.83l-3.06-8.67h-6.05l5.96,16.35-2.09,12.14h5.34l2-11.73,12.17-16.76h-6.36ZM98.08,38.69h-4.81l-13.68,28.49h5.72l3.66-7.89h6.78l1.07,7.89h5.69l-4.43-28.49ZM122.84,39.52c-1.52-.76-3.1-.83-4.59-.83h-10.27l-4.9,28.49h5.33l1.97-11.44h2.1c1.66,0,2.22,0,3.98,5.22l2.08,6.22h6.15l-3.02-8.77c-.58-1.71-1.19-2.86-1.81-3.68,3.15-1.21,5.18-3.79,5.82-7.45.59-3.5-.51-6.55-2.84-7.77ZM131.83,38.69l-4.91,28.49h5.32l4.91-28.49h-5.32ZM155.25,40.79c-1.39-1.64-3.53-2.5-6.22-2.5-5,0-8.92,3.3-9.76,8.21-1.09,6.34,4.01,7.88,6.44,8.62,4.35,1.37,4.86,1.77,4.57,3.48-.43,2.46-2.71,3.34-4.69,3.34-.75,0-3.24-.17-3.77-2.36-.14-.55-.17-1.28-.07-2.17l.16-1.6-5.21.61-.14,1.17c-.09.7-.24,1.88,0,3.38.74,4.4,3.64,6.63,8.63,6.63s9.36-3.62,10.27-8.8c1.17-6.82-4.16-8.38-7.69-9.42-3.64-1.05-3.55-1.58-3.36-2.64.43-2.52,3.1-2.79,4.23-2.79s1.98.26,2.44.76c.61.69.58,1.9.5,2.75l-.15,1.55,5.19-.48.15-1.01c.4-2.77-.12-5.1-1.5-6.73ZM172.71,38.69h-4.83l-13.68,28.49h5.73l3.65-7.89h6.79l1.09,7.89h5.68l-4.43-28.49ZM197.03,38.69l-2.75,15.99-6.25-15.99h-4.75l-4.3,28.49h4.87l2.77-17.39,7.5,17.39h4.25l3.78-28.49h-5.12ZM168.78,48.23c.03-.06.06-.13.09-.19.01.07.02.15.04.23l.74,5.71h-3.6l2.73-5.75ZM118.62,49.61c-.98.47-1.7.47-2.88.47h-4.39l1.03-5.94h5.51c.96,0,1.51.13,1.98.5.38.27.69,1.09.5,2.2-.21,1.19-.96,2.38-1.73,2.77ZM94.16,48.23c.03-.07.06-.14.09-.2.01.08.02.16.04.24l.75,5.71h-3.6l2.72-5.75ZM28.38,20.44l-.08-.59s8.7-.05,9.56-.05v-2.93c-.86,0-9.52.05-9.52.05l.12-.59c.03-.12,2-9.11,10.88-9.11s10.85,8.93,10.85,8.99l.13.62s-9.06-.06-10.15-.08v3.08c1.1.03,10.2.04,10.2.04l-.07.56c-.01.09-1.51,9.52-10.96,9.52s-10.96-9.45-10.97-9.54ZM49.08,15.82c-.43-1.55-2.43-7.59-9.73-7.59s-9.39,6.09-9.77,7.56c1.27,0,18.35.03,19.5.03ZM49.22,20.89c-1.06,0-18.6-.02-19.65,0,.44,1.91,2.4,8.11,9.77,8.11s9.43-6.18,9.87-8.1ZM194.56,26.42c-.75.44-1.56.67-2.42.67s-1.66-.23-2.4-.68c-.75-.45-1.34-1.06-1.78-1.82-.43-.76-.65-1.59-.65-2.47s.21-1.7.65-2.46c.44-.77,1.04-1.38,1.79-1.81.75-.45,1.55-.67,2.4-.67s1.69.22,2.43.67c.75.45,1.33,1.06,1.76,1.83.43.77.64,1.6.64,2.48s-.21,1.7-.65,2.46c-.43.76-1.03,1.36-1.78,1.81ZM195.77,20.01c-.37-.67-.88-1.2-1.52-1.58-.64-.39-1.33-.59-2.08-.59-1.15,0-2.14.42-2.95,1.25-.83.83-1.24,1.85-1.24,3.04,0,.75.18,1.46.56,2.12.37.66.88,1.19,1.53,1.57.65.39,1.34.58,2.1.58,1.12,0,2.09-.41,2.92-1.24.82-.83,1.23-1.85,1.23-3.05,0-.74-.19-1.44-.55-2.11ZM193.56,24.1l-.05-.69c-.02-.35-.09-.57-.21-.68-.12-.11-.42-.16-.88-.16h-1.4v2.37h-.88v-5.69h2.32c.7,0,1.2.12,1.51.37.31.24.47.66.47,1.24s-.24.99-.69,1.25c.22.11.38.25.48.4.1.15.15.45.15.89v.65c0,.27.07.51.2.74l.09.15h-.99c-.06-.22-.1-.49-.12-.84ZM193.3,20.24c-.17-.12-.45-.18-.85-.18h-1.42v1.69h1.37c.4,0,.7-.06.88-.18.18-.13.29-.35.29-.67s-.09-.53-.26-.66Z"/></svg>
+
+    </a>
+    <nav class="site-header__nav" aria-label="主選單">
+      <a href="cbm588.html">醫療酪酸菌</a>
+      <a href="ngp.html">次世代益生菌</a>
+      <a href="twstore.html">購買通路</a>
+      <a href="product.html">產品列表</a>
+      <a href="faq.html">常見問題</a>
+    </nav>
+    <div class="site-header__actions">
+      <a class="btn btn--line" href="https://lin.ee/RuxohDy" target="_blank" rel="noopener">
+        <svg aria-hidden="true"><use href="#i-line"/></svg><span class="btn--line__text">LINE 客服</span>
+      </a>
+      <button class="site-header__toggle" type="button" aria-label="開啟選單" aria-expanded="false" aria-controls="site-menu" data-menu-toggle>
+        <span class="site-header__toggle-bar" aria-hidden="true"></span>
+        <span class="site-header__toggle-bar" aria-hidden="true"></span>
+      </button>
+    </div>
+  </div>
+
+  <!-- 全螢幕選單（平板以下）：品牌紅漸層底、白字置中，從漢堡按鈕的位置以圓形展開，連結依序滑入；LINE 客服接在最後一個連結下方（白底 CTA） -->
+  <div class="site-menu" id="site-menu" aria-hidden="true" data-menu>
+    <!-- 裝飾粗圓環（呼應產品包裝上的圓圈） -->
+    <span class="site-menu__ring" aria-hidden="true"></span>
+    <span class="site-menu__ring site-menu__ring--sm" aria-hidden="true"></span>
+    <div class="container site-menu__inner">
+      <a class="site-menu__logo" href="index.html" tabindex="-1">
+        <!-- 妙利散 MIYARISAN 主 Logo（素材：logo2.svg，已最佳化：只保留單一路徑，顏色改由 CSS 控制）
+     顏色跟著 CSS color 走（fill="currentColor"）：header 用 Logo 紅、footer 用白色
+     用法：在頁面寫 include 這個檔案，並傳入 class（例如 site-header__logo-svg） -->
+<svg class="logo site-menu__logo-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 229.02 79.11" role="img" aria-label="妙利散® MIYARISAN"><path fill="currentColor" fill-rule="evenodd" d="M114.49,79.11C65.19,79.11,0,69.15,0,51.07c0-7.17,11.4-13.2,28.13-17.81-4.24-3.41-6.96-8.7-6.96-14.65C21.17,8.36,29.32,0,39.35,0s18.18,8.36,18.18,18.61c0,3.27-.83,6.35-2.28,9.03,19.23-2.99,40.63-4.61,59.24-4.61,47.65,0,114.52,9.48,114.52,28.04s-69.88,28.04-114.52,28.04ZM24.32,67.14h5.94l3.11-17.38,3.31,13.55-.04.14h.08l.9,3.69h3.74l5.43-16.43.99,16.43h5.47l-1.56-28.45h-5.75l-6.09,18.53-3.99-18.53h-6.18l-5.38,28.45ZM56.56,18.61c0-9.48-7.36-17.16-16.53-17.55v2.66c7.73.38,13.58,7.03,13.58,15.03s-5.75,13.64-13.01,14.54v-.99c6.54-.9,12.06-6.2,12.06-13.69s-5.8-13.96-13.3-13.96-13.64,6.28-13.64,13.96c0,6.66,4.89,12.92,11.79,13.6v.99c-7.44-.69-12.75-7.36-12.75-14.6,0-7.69,5.73-13.98,13.04-14.79V1.16c-8.75.81-15.65,8.29-15.65,17.45,0,9.72,7.72,17.64,17.21,17.64s17.21-7.92,17.21-17.64ZM59.66,38.69l-4.9,28.49h5.33l4.89-28.49h-5.32ZM83.53,38.69l-5.75,8.22-.26.38c-.29.42-.77,1.11-1.28,1.89-.17-.51-.36-1.08-.62-1.83l-3.06-8.67h-6.05l5.96,16.35-2.09,12.14h5.34l2-11.73,12.17-16.76h-6.36ZM98.08,38.69h-4.81l-13.68,28.49h5.72l3.66-7.89h6.78l1.07,7.89h5.69l-4.43-28.49ZM122.84,39.52c-1.52-.76-3.1-.83-4.59-.83h-10.27l-4.9,28.49h5.33l1.97-11.44h2.1c1.66,0,2.22,0,3.98,5.22l2.08,6.22h6.15l-3.02-8.77c-.58-1.71-1.19-2.86-1.81-3.68,3.15-1.21,5.18-3.79,5.82-7.45.59-3.5-.51-6.55-2.84-7.77ZM131.83,38.69l-4.91,28.49h5.32l4.91-28.49h-5.32ZM155.25,40.79c-1.39-1.64-3.53-2.5-6.22-2.5-5,0-8.92,3.3-9.76,8.21-1.09,6.34,4.01,7.88,6.44,8.62,4.35,1.37,4.86,1.77,4.57,3.48-.43,2.46-2.71,3.34-4.69,3.34-.75,0-3.24-.17-3.77-2.36-.14-.55-.17-1.28-.07-2.17l.16-1.6-5.21.61-.14,1.17c-.09.7-.24,1.88,0,3.38.74,4.4,3.64,6.63,8.63,6.63s9.36-3.62,10.27-8.8c1.17-6.82-4.16-8.38-7.69-9.42-3.64-1.05-3.55-1.58-3.36-2.64.43-2.52,3.1-2.79,4.23-2.79s1.98.26,2.44.76c.61.69.58,1.9.5,2.75l-.15,1.55,5.19-.48.15-1.01c.4-2.77-.12-5.1-1.5-6.73ZM172.71,38.69h-4.83l-13.68,28.49h5.73l3.65-7.89h6.79l1.09,7.89h5.68l-4.43-28.49ZM197.03,38.69l-2.75,15.99-6.25-15.99h-4.75l-4.3,28.49h4.87l2.77-17.39,7.5,17.39h4.25l3.78-28.49h-5.12ZM168.78,48.23c.03-.06.06-.13.09-.19.01.07.02.15.04.23l.74,5.71h-3.6l2.73-5.75ZM118.62,49.61c-.98.47-1.7.47-2.88.47h-4.39l1.03-5.94h5.51c.96,0,1.51.13,1.98.5.38.27.69,1.09.5,2.2-.21,1.19-.96,2.38-1.73,2.77ZM94.16,48.23c.03-.07.06-.14.09-.2.01.08.02.16.04.24l.75,5.71h-3.6l2.72-5.75ZM28.38,20.44l-.08-.59s8.7-.05,9.56-.05v-2.93c-.86,0-9.52.05-9.52.05l.12-.59c.03-.12,2-9.11,10.88-9.11s10.85,8.93,10.85,8.99l.13.62s-9.06-.06-10.15-.08v3.08c1.1.03,10.2.04,10.2.04l-.07.56c-.01.09-1.51,9.52-10.96,9.52s-10.96-9.45-10.97-9.54ZM49.08,15.82c-.43-1.55-2.43-7.59-9.73-7.59s-9.39,6.09-9.77,7.56c1.27,0,18.35.03,19.5.03ZM49.22,20.89c-1.06,0-18.6-.02-19.65,0,.44,1.91,2.4,8.11,9.77,8.11s9.43-6.18,9.87-8.1ZM194.56,26.42c-.75.44-1.56.67-2.42.67s-1.66-.23-2.4-.68c-.75-.45-1.34-1.06-1.78-1.82-.43-.76-.65-1.59-.65-2.47s.21-1.7.65-2.46c.44-.77,1.04-1.38,1.79-1.81.75-.45,1.55-.67,2.4-.67s1.69.22,2.43.67c.75.45,1.33,1.06,1.76,1.83.43.77.64,1.6.64,2.48s-.21,1.7-.65,2.46c-.43.76-1.03,1.36-1.78,1.81ZM195.77,20.01c-.37-.67-.88-1.2-1.52-1.58-.64-.39-1.33-.59-2.08-.59-1.15,0-2.14.42-2.95,1.25-.83.83-1.24,1.85-1.24,3.04,0,.75.18,1.46.56,2.12.37.66.88,1.19,1.53,1.57.65.39,1.34.58,2.1.58,1.12,0,2.09-.41,2.92-1.24.82-.83,1.23-1.85,1.23-3.05,0-.74-.19-1.44-.55-2.11ZM193.56,24.1l-.05-.69c-.02-.35-.09-.57-.21-.68-.12-.11-.42-.16-.88-.16h-1.4v2.37h-.88v-5.69h2.32c.7,0,1.2.12,1.51.37.31.24.47.66.47,1.24s-.24.99-.69,1.25c.22.11.38.25.48.4.1.15.15.45.15.89v.65c0,.27.07.51.2.74l.09.15h-.99c-.06-.22-.1-.49-.12-.84ZM193.3,20.24c-.17-.12-.45-.18-.85-.18h-1.42v1.69h1.37c.4,0,.7-.06.88-.18.18-.13.29-.35.29-.67s-.09-.53-.26-.66Z"/></svg>
+
+      </a>
+      <nav class="site-menu__nav" aria-label="主選單">
+        <a href="cbm588.html" tabindex="-1">醫療酪酸菌</a>
+        <a href="ngp.html" tabindex="-1">次世代益生菌</a>
+        <a href="twstore.html" tabindex="-1">購買通路</a>
+        <a href="product.html" tabindex="-1">產品列表</a>
+        <a href="faq.html" tabindex="-1">常見問題</a>
+      </nav>
+      <a class="btn btn--line site-menu__line" href="https://lin.ee/RuxohDy" target="_blank" rel="noopener" tabindex="-1">
+        <svg aria-hidden="true"><use href="#i-line"/></svg>LINE 客服
+      </a>
+    </div>
+  </div>
+</header>
+
+
+  <main>
+    <!-- NGP Hero｜文案：文案全集 4.1｜2026-12 正式素材 v3
+     客戶補充：NGP 不是菌種名稱，而是「科學研究」概念，妙利散（CBM588）符合這套學術臨床驗證 → 主軸改為「選購新觀念」；黃色菌株圖可沿用到所有頁面。
+     版型：沿用 CBM588 Hero 的圓角 banner、縮放單位 --u、字級與按鈕（class 共用 .cbm-hero*，NGP 覆寫在 ngp/hero.css）
+     背景＝虛焦實驗室滿版圖（ngp/hero-lab）；前景＝金黃雙芽孢去背透明圖（ngp/strain，壓圖腳本 unmix 去背），疊在右側試管前；
+     DNA＝網頁疊加的金色光點螺旋 SVG（極淡、緩慢漂移，不畫進圖裡；手機隱藏）
+     （打樣時菌株周圍的四顆檢驗標籤，2026-12 依使用者指示拿掉，維持下方信任列）
+     < 1024：菌株在上、文案在下置中 -->
+<section class="cbm-hero ngp-hero" id="hero">
+  <div class="cbm-hero__bg" aria-hidden="true">
+    <picture><source type="image/webp" srcset="/assets/hero-lab-BNgjr8Zv.webp"><img class="cbm-hero__bg-img ngp-hero__bg-img" src="/assets/hero-lab-Ch3rrFP3.jpg" alt="" width="3744" height="1404" fetchpriority="high"></picture>
+    <svg class="ngp-hero__dna-sprite" width="0" height="0" focusable="false">
+      <symbol id="ngp-dna" viewBox="0 -4 120 608">
+        <path class="ngp-dna__rung" d="M71.1 10H48.9M89.1 30H30.9M96.0 50H24.0M89.1 70H30.9M71.1 90H48.9M48.9 110H71.1M30.9 130H89.1M24.0 150H96.0M30.9 170H89.1M48.9 190H71.1M71.1 210H48.9M89.1 230H30.9M96.0 250H24.0M89.1 270H30.9M71.1 290H48.9M48.9 310H71.1M30.9 330H89.1M24.0 350H96.0M30.9 370H89.1M48.9 390H71.1M71.1 410H48.9M89.1 430H30.9M96.0 450H24.0M89.1 470H30.9M71.1 490H48.9M48.9 510H71.1M30.9 530H89.1M24.0 550H96.0M30.9 570H89.1M48.9 590H71.1"/>
+        <path class="ngp-dna__strand" d="M60.0 0L64.5 4L69.0 8L73.3 12L77.3 16L81.2 20L84.6 24L87.7 28L90.4 32L92.6 36L94.2 40L95.4 44L95.9 48L95.9 52L95.4 56L94.2 60L92.6 64L90.4 68L87.7 72L84.6 76L81.2 80L77.3 84L73.3 88L69.0 92L64.5 96L60.0 100L55.5 104L51.0 108L46.7 112L42.7 116L38.8 120L35.4 124L32.3 128L29.6 132L27.4 136L25.8 140L24.6 144L24.1 148L24.1 152L24.6 156L25.8 160L27.4 164L29.6 168L32.3 172L35.4 176L38.8 180L42.7 184L46.7 188L51.0 192L55.5 196L60.0 200L64.5 204L69.0 208L73.3 212L77.3 216L81.2 220L84.6 224L87.7 228L90.4 232L92.6 236L94.2 240L95.4 244L95.9 248L95.9 252L95.4 256L94.2 260L92.6 264L90.4 268L87.7 272L84.6 276L81.2 280L77.3 284L73.3 288L69.0 292L64.5 296L60.0 300L55.5 304L51.0 308L46.7 312L42.7 316L38.8 320L35.4 324L32.3 328L29.6 332L27.4 336L25.8 340L24.6 344L24.1 348L24.1 352L24.6 356L25.8 360L27.4 364L29.6 368L32.3 372L35.4 376L38.8 380L42.7 384L46.7 388L51.0 392L55.5 396L60.0 400L64.5 404L69.0 408L73.3 412L77.3 416L81.2 420L84.6 424L87.7 428L90.4 432L92.6 436L94.2 440L95.4 444L95.9 448L95.9 452L95.4 456L94.2 460L92.6 464L90.4 468L87.7 472L84.6 476L81.2 480L77.3 484L73.3 488L69.0 492L64.5 496L60.0 500L55.5 504L51.0 508L46.7 512L42.7 516L38.8 520L35.4 524L32.3 528L29.6 532L27.4 536L25.8 540L24.6 544L24.1 548L24.1 552L24.6 556L25.8 560L27.4 564L29.6 568L32.3 572L35.4 576L38.8 580L42.7 584L46.7 588L51.0 592L55.5 596L60.0 600"/>
+        <path class="ngp-dna__strand" d="M60.0 0L55.5 4L51.0 8L46.7 12L42.7 16L38.8 20L35.4 24L32.3 28L29.6 32L27.4 36L25.8 40L24.6 44L24.1 48L24.1 52L24.6 56L25.8 60L27.4 64L29.6 68L32.3 72L35.4 76L38.8 80L42.7 84L46.7 88L51.0 92L55.5 96L60.0 100L64.5 104L69.0 108L73.3 112L77.3 116L81.2 120L84.6 124L87.7 128L90.4 132L92.6 136L94.2 140L95.4 144L95.9 148L95.9 152L95.4 156L94.2 160L92.6 164L90.4 168L87.7 172L84.6 176L81.2 180L77.3 184L73.3 188L69.0 192L64.5 196L60.0 200L55.5 204L51.0 208L46.7 212L42.7 216L38.8 220L35.4 224L32.3 228L29.6 232L27.4 236L25.8 240L24.6 244L24.1 248L24.1 252L24.6 256L25.8 260L27.4 264L29.6 268L32.3 272L35.4 276L38.8 280L42.7 284L46.7 288L51.0 292L55.5 296L60.0 300L64.5 304L69.0 308L73.3 312L77.3 316L81.2 320L84.6 324L87.7 328L90.4 332L92.6 336L94.2 340L95.4 344L95.9 348L95.9 352L95.4 356L94.2 360L92.6 364L90.4 368L87.7 372L84.6 376L81.2 380L77.3 384L73.3 388L69.0 392L64.5 396L60.0 400L55.5 404L51.0 408L46.7 412L42.7 416L38.8 420L35.4 424L32.3 428L29.6 432L27.4 436L25.8 440L24.6 444L24.1 448L24.1 452L24.6 456L25.8 460L27.4 464L29.6 468L32.3 472L35.4 476L38.8 480L42.7 484L46.7 488L51.0 492L55.5 496L60.0 500L64.5 504L69.0 508L73.3 512L77.3 516L81.2 520L84.6 524L87.7 528L90.4 532L92.6 536L94.2 540L95.4 544L95.9 548L95.9 552L95.4 556L94.2 560L92.6 564L90.4 568L87.7 572L84.6 576L81.2 580L77.3 584L73.3 588L69.0 592L64.5 596L60.0 600"/>
+      </symbol>
+    </svg>
+    <svg class="ngp-hero__dna ngp-hero__dna--a" focusable="false"><use href="#ngp-dna"/></svg>
+    <svg class="ngp-hero__dna ngp-hero__dna--b" focusable="false"><use href="#ngp-dna"/></svg>
+    <svg class="ngp-hero__dna ngp-hero__dna--c" focusable="false"><use href="#ngp-dna"/></svg>
+  </div>
+
+  <div class="cbm-hero__grid">
+    <div class="cbm-hero__copy">
+      <span class="tag-pill">
+        <svg class="icon" aria-hidden="true"><use href="#i-flask"/></svg>次世代益生菌研究・突破傳統益生菌限制
+      </span>
+
+      <h1 class="cbm-hero__title">
+        <span class="cbm-hero__title-zh"><em class="text-grad">次世代</em><br class="sm-hide">益生菌</span>
+        <em class="cbm-hero__title-en text-grad">NGP</em>
+      </h1>
+
+      <p class="lead">一般人以為益生菌就是補充好菌。<br class="sm-hide">但科學家現在關注的，已經是另一個等級的東西了。</p>
+
+      <div class="btn-group">
+        <a class="btn btn--primary btn--arrow btn--pulse" href="#what-is-ngp">了解 NGP<span class="btn__arrow"><svg aria-hidden="true"><use href="#i-arrow"/></svg></span></a>
+        <a class="btn btn--secondary" href="https://lin.ee/RuxohDy" target="_blank" rel="noopener">LINE 諮詢</a>
+      </div>
+    </div>
+
+    <div class="ngp-hero__visual">
+      <div class="ngp-hero__strain">
+        <picture><source type="image/webp" srcset="/assets/strain-nINawIZ8.webp"><img src="/assets/strain-mVWxNp0G.png" alt="次世代益生菌 NGP" width="1500" height="1500" fetchpriority="high"></picture>
+      </div>
+    </div>
+  </div>
+</section>
+
+    <!-- NGP 信任列｜文案：文案全集 4.2｜樣式：components/trust-bar.css（兩行版：主文字＋副文字，同 cbm588） -->
+<section class="trust-bar trust-bar--overlap container" aria-label="次世代益生菌特點">
+  <div class="trust-bar__item"><svg class="icon" aria-hidden="true"><use href="#i-shield"/></svg><div class="trust-bar__text"><span>藥品級開發標準</span><small>依 GMP 製造</small></div></div>
+  <div class="trust-bar__item"><svg class="icon" aria-hidden="true"><use href="#i-strain"/></svg><div class="trust-bar__text"><span>菌株層級鑑定</span><small>全基因體定序</small></div></div>
+  <div class="trust-bar__item"><svg class="icon" aria-hidden="true"><use href="#i-clinical"/></svg><div class="trust-bar__text"><span>正式人體 RCT</span><small>同行評審發表</small></div></div>
+  <div class="trust-bar__item"><svg class="icon" aria-hidden="true"><use href="#i-hospital"/></svg><div class="trust-bar__text"><span>醫療專業通路</span><small>非超商貨架</small></div></div>
+</section>
+
+    <!-- NGP 問題揭露｜文案：文案全集 4.3
+     版型（新格式）：灰階底（同首頁痛點區 --grad-sec-grey，「問題」主題沿用同一種底色）
+       ① 標題置中（背後英文大字 REALITY）
+       ② 2026-12 左右對調（桌機）：右＝數據面板：兩個存活率上下對比（一般乳酸菌灰色、NGP 宮入菌品牌漸層），各帶一條存活率長條（10%／100%，視覺輔助）
+          左＝原稿 survival-comparison.svg 改用網頁元件重畫（.survival，role="img"，alt 照原稿；圖內文字 aria-hidden）：
+          起點「100億 吃下去」→ 兩條軌道（一般乳酸菌／宮入菌株）各經過「pH 2 胃酸關卡」→「存活下來」→ 終點「腸道 目的地」；
+          軌道上的菌點往右流動，一般乳酸菌過了胃酸關卡只剩稀疏灰點，宮入菌株維持滿密度
+       ③ 醫師引言（2026-12 v3，共用 ngp/quote.css）：白卡內左＝醫師插圖（頭部破格超出卡片上緣）、右＝引言
+     底部多留下一區（什麼是 NGP）的疊入量。
+     < 1024：數據面板與流程圖上下排；< 768 流程圖改直式（起點在上、終點在下） -->
+<section class="ngp-problem" id="problem">
+  <div class="container ngp-problem__inner">
+    <div class="ngp-problem__head" data-reveal>
+      <div class="bg-word-heading">
+        <span class="bg-word ngp-problem__word" aria-hidden="true">REALITY</span>
+        <div class="ngp-problem__title">
+          <span class="eyebrow">THE REALITY</span>
+          <h2 class="h2">吃下去，<span class="text-grad">不一定到得了</span></h2>
+        </div>
+      </div>
+      <p class="subtitle">保健食品等級的益生菌，從來沒有被要求「菌必須活著抵達腸道」。<br class="sm-hide">大部分廠商標榜的菌數，只是出廠時的數字。</p>
+    </div>
+
+    <div class="ngp-problem__grid">
+      <!-- 數據面板（文案全集 4.3） -->
+      <div class="survival-stats" data-reveal>
+        <div class="survival-stat">
+          <span class="survival-stat__value">&lt;10%</span>
+          <div class="survival-stat__text">
+            <h3 class="survival-stat__title">一般乳酸菌</h3>
+            <p class="survival-stat__desc">空腹胃酸環境存活率<br>100 億吃下去，到腸道不到 10 億</p>
+          </div>
+          <span class="survival-stat__bar meter" style="--w:10%" aria-hidden="true"><i class="meter__fill"></i></span>
+        </div>
+        <div class="survival-stat survival-stat--ngp">
+          <span class="survival-stat__value">100%</span>
+          <div class="survival-stat__text">
+            <h3 class="survival-stat__title">NGP 宮入菌</h3>
+            <p class="survival-stat__desc">空腹胃酸環境存活率<br>芽孢結構保護，順利抵達腸道</p>
+          </div>
+          <span class="survival-stat__bar meter meter--brand" style="--w:100%" aria-hidden="true"><i class="meter__fill"></i></span>
+        </div>
+      </div>
+
+      <!-- 存活比較圖（原稿 survival-comparison.svg，改為網頁元件；圖內文字照原稿）
+           2026-12 v2：底圖＝粉末溶入水杯照片（刷淡）；起點／終點加 icon；兩條菌點軌道各為一整條（一般乳酸菌過關卡後變稀疏）；
+           pH 2 改成一個跨兩條軌道的直立長框，框內液體波動＋氣泡（象徵胃酸），軌道從框後穿過 -->
+      <figure class="survival" data-reveal>
+        <div class="survival__board" role="img" aria-label="你吞的 100 億菌，最後剩幾億？一般乳酸菌 pH 2 存活不到 10 億，宮入菌株存活 100 億">
+          <div class="survival__node survival__node--start" aria-hidden="true">
+            <svg class="icon survival__node-icon"><use href="#i-spoon"/></svg>
+            <b>100億</b><span>吃下去</span>
+          </div>
+
+          <div class="survival__lanes" aria-hidden="true">
+            <div class="survival__lane">
+              <span class="survival__lane-name">一般乳酸菌</span>
+              <span class="survival__track"></span>
+              <span class="survival__result"><b>&lt;10億</b><span>存活下來</span></span>
+            </div>
+            <div class="survival__lane survival__lane--ngp">
+              <span class="survival__lane-name"><svg class="icon"><use href="#i-check"/></svg>宮入菌株</span>
+              <span class="survival__track"></span>
+              <span class="survival__result"><b>100億</b><span>存活下來</span></span>
+            </div>
+            <span class="survival__gate">
+              <span class="survival__gate-acid"></span>
+              <span class="survival__gate-label"><b>pH 2</b><span>胃酸關卡</span></span>
+            </span>
+          </div>
+
+          <div class="survival__node survival__node--end" aria-hidden="true">
+            <span class="survival__node-chip"><svg class="icon survival__node-icon"><use href="#i-gut"/></svg></span>
+            <b>腸道</b><span>目的地</span>
+          </div>
+        </div>
+        <figcaption class="survival__note">＊乳酸菌各菌株表現差異大，本數據為代表性趨勢比較。</figcaption>
+      </figure>
+    </div>
+
+    <!-- 引言框（文案全集 4.3） -->
+    <blockquote class="ngp-quote" data-reveal>
+      <span class="ngp-quote__figure" aria-hidden="true">
+        <picture><source type="image/webp" srcset="/assets/doctor-BI-drgET.webp"><img src="/assets/doctor-1hs-ciEr.png" alt="" width="400" height="583" loading="lazy" decoding="async"></picture>
+      </span>
+      <div class="ngp-quote__bubble">
+        <span class="ngp-quote__mark" aria-hidden="true">“</span>
+        <p>這不是品牌的問題。保健食品等級的益生菌，<em class="text-mark text-mark--wrap">本來就沒有被要求需要有效果</em>。</p>
+      </div>
+    </blockquote>
+  </div>
+</section>
+
+    <!-- NGP 什麼是 NGP｜文案：文案全集 4.4＋4.5 中段橫幅（素材 NGP-MID-BANNER，原稿 ngp-petri.jpg）
+     版型：白底、往上疊入問題揭露（左上大圓弧＋中性灰柔影，同首頁解決方案疊在痛點上）
+       ① 上方左右兩欄：左＝英文大字 NGP＋眉標＋標題；右＝兩段說明＋三個標籤（2026-12 拿掉分隔線、右欄加寬）
+       ② 法規卡三張並排（地區標籤＋標題＋內文）：2026-12 三張各配極淡底色（美國淡藍／日本淡粉／歐盟淡金，上方淡往下退白）；美國卡內文最長、欄寬較大
+          右上角＝1/4 圓國旗（2026-12 取代 US／JP／EU 代碼字；國旗 SVG 用國旗原色，主圖案放在 1/4 圓看得到的位置）
+       ③ 同一區塊底部接滿版圓角橫幅（同 cbm588 中段橫幅尺寸），下一區（比較表）往上疊入橫幅下緣
+     原稿 <strong>（開發標準、機制理解、臨床驗證深度）改用 .text-mark 螢光底線。
+     < 1024：標題在上、說明在下；法規卡一欄 -->
+<section class="ngp-what" id="what-is-ngp">
+  <div class="container ngp-what__inner">
+    <div class="ngp-what__intro">
+      <div class="ngp-what__head" data-reveal>
+        <div class="bg-word-heading">
+          <span class="bg-word" aria-hidden="true">NGP</span>
+          <div class="ngp-what__title">
+            <span class="eyebrow">NEXT GENERATION</span>
+            <h2 class="h2">什麼是<span class="text-grad">次世代益生菌</span><br class="sm-hide">（NGP）？</h2>
+          </div>
+        </div>
+      </div>
+      <div class="ngp-what__copy" data-reveal>
+        <p class="lead">NGP 是 Next Generation Probiotics 的縮寫，是學術界基於近年研究進展提出的分類框架。這類菌株的特點是：在基因技術輔助下被精密鑑定、有完整的安全性確認，並具有可描述、可重現的作用機制。</p>
+        <p class="lead">NGP 不是一個品牌，它描述的是一批在<strong class="text-mark text-mark--wrap">開發標準、機制理解、臨床驗證深度</strong>上，都與傳統保健益生菌本質不同的菌株。</p>
+        <div class="tag-list">
+          <span class="tag-pill"><svg class="icon" aria-hidden="true"><use href="#i-capsule"/></svg>LBP 活體生物治療產品</span>
+          <span class="tag-pill"><svg class="icon" aria-hidden="true"><use href="#i-strain"/></svg>全基因體定序</span>
+          <span class="tag-pill"><svg class="icon" aria-hidden="true"><use href="#i-clinical"/></svg>RCT 臨床試驗</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- 法規卡片（文案全集 4.4） -->
+    <ul class="reg-cards">
+      <li class="reg-card reg-card--us" data-reveal>
+        <div class="reg-card__top">
+          <span class="reg-card__region">美國 FDA</span>
+          <span class="reg-card__flag" aria-hidden="true"><svg viewBox="0 0 100 100" preserveAspectRatio="xMidYMid slice" focusable="false"><rect width="100" height="100" fill="#FFFFFF"/><path fill="#B22234" d="M0 0.00h100v7.69H0zM0 15.38h100v7.69H0zM0 30.77h100v7.69H0zM0 46.15h100v7.69H0zM0 61.54h100v7.69H0zM0 76.92h100v7.69H0zM0 92.31h100v7.69H0z"/><rect width="50" height="53.85" fill="#3C3B6E"/><path fill="#FFFFFF" d="M6.00 3.80L6.54 5.25L8.09 5.32L6.88 6.29L7.29 7.78L6.00 6.92L4.71 7.78L5.12 6.29L3.91 5.32L5.46 5.25ZM15.00 3.80L15.54 5.25L17.09 5.32L15.88 6.29L16.29 7.78L15.00 6.92L13.71 7.78L14.12 6.29L12.91 5.32L14.46 5.25ZM24.00 3.80L24.54 5.25L26.09 5.32L24.88 6.29L25.29 7.78L24.00 6.92L22.71 7.78L23.12 6.29L21.91 5.32L23.46 5.25ZM33.00 3.80L33.54 5.25L35.09 5.32L33.88 6.29L34.29 7.78L33.00 6.92L31.71 7.78L32.12 6.29L30.91 5.32L32.46 5.25ZM42.00 3.80L42.54 5.25L44.09 5.32L42.88 6.29L43.29 7.78L42.00 6.92L40.71 7.78L41.12 6.29L39.91 5.32L41.46 5.25ZM10.50 13.80L11.04 15.25L12.59 15.32L11.38 16.29L11.79 17.78L10.50 16.92L9.21 17.78L9.62 16.29L8.41 15.32L9.96 15.25ZM19.50 13.80L20.04 15.25L21.59 15.32L20.38 16.29L20.79 17.78L19.50 16.92L18.21 17.78L18.62 16.29L17.41 15.32L18.96 15.25ZM28.50 13.80L29.04 15.25L30.59 15.32L29.38 16.29L29.79 17.78L28.50 16.92L27.21 17.78L27.62 16.29L26.41 15.32L27.96 15.25ZM37.50 13.80L38.04 15.25L39.59 15.32L38.38 16.29L38.79 17.78L37.50 16.92L36.21 17.78L36.62 16.29L35.41 15.32L36.96 15.25ZM46.50 13.80L47.04 15.25L48.59 15.32L47.38 16.29L47.79 17.78L46.50 16.92L45.21 17.78L45.62 16.29L44.41 15.32L45.96 15.25ZM6.00 23.80L6.54 25.25L8.09 25.32L6.88 26.29L7.29 27.78L6.00 26.92L4.71 27.78L5.12 26.29L3.91 25.32L5.46 25.25ZM15.00 23.80L15.54 25.25L17.09 25.32L15.88 26.29L16.29 27.78L15.00 26.92L13.71 27.78L14.12 26.29L12.91 25.32L14.46 25.25ZM24.00 23.80L24.54 25.25L26.09 25.32L24.88 26.29L25.29 27.78L24.00 26.92L22.71 27.78L23.12 26.29L21.91 25.32L23.46 25.25ZM33.00 23.80L33.54 25.25L35.09 25.32L33.88 26.29L34.29 27.78L33.00 26.92L31.71 27.78L32.12 26.29L30.91 25.32L32.46 25.25ZM42.00 23.80L42.54 25.25L44.09 25.32L42.88 26.29L43.29 27.78L42.00 26.92L40.71 27.78L41.12 26.29L39.91 25.32L41.46 25.25ZM10.50 33.80L11.04 35.25L12.59 35.32L11.38 36.29L11.79 37.78L10.50 36.92L9.21 37.78L9.62 36.29L8.41 35.32L9.96 35.25ZM19.50 33.80L20.04 35.25L21.59 35.32L20.38 36.29L20.79 37.78L19.50 36.92L18.21 37.78L18.62 36.29L17.41 35.32L18.96 35.25ZM28.50 33.80L29.04 35.25L30.59 35.32L29.38 36.29L29.79 37.78L28.50 36.92L27.21 37.78L27.62 36.29L26.41 35.32L27.96 35.25ZM37.50 33.80L38.04 35.25L39.59 35.32L38.38 36.29L38.79 37.78L37.50 36.92L36.21 37.78L36.62 36.29L35.41 35.32L36.96 35.25ZM46.50 33.80L47.04 35.25L48.59 35.32L47.38 36.29L47.79 37.78L46.50 36.92L45.21 37.78L45.62 36.29L44.41 35.32L45.96 35.25Z"/></svg></span>
+        </div>
+        <h3 class="card__title">LBP 藥品審查框架</h3>
+        <p class="body">美國 FDA 將「含有活體微生物、用於預防或治療人類疾病」的非疫苗產品定義為 LBP（Live Biotherapeutic Products，活體生物藥物），需依照新藥法規開發，提交 IND（新藥臨床試驗申請）並完成正式人體臨床試驗審查。截至2026年初，全球獲 FDA 正式核准上市的 LBP 僅有 2 項，足見其機理驗證與法規審查之嚴苛。</p>
+      </li>
+      <li class="reg-card reg-card--jp" data-reveal>
+        <div class="reg-card__top">
+          <span class="reg-card__region">日本</span>
+          <span class="reg-card__flag" aria-hidden="true"><svg viewBox="0 0 100 100" preserveAspectRatio="xMidYMid slice" focusable="false"><rect width="100" height="100" fill="#FFFFFF"/><circle cx="60" cy="40" r="22" fill="#BC002D"/></svg></span>
+        </div>
+        <h3 class="card__title">數十年處方藥使用歷史</h3>
+        <p class="body">日本已有依藥品法規核准、由醫師處方開立的 NGP 性質製劑，有數十年臨床使用歷史。在法律定義上，這類製劑與一般市售的傳統益生菌是完全不同層級的產品</p>
+      </li>
+      <li class="reg-card reg-card--eu" data-reveal>
+        <div class="reg-card__top">
+          <span class="reg-card__region">歐盟 EFSA</span>
+          <span class="reg-card__flag" aria-hidden="true"><svg viewBox="0 0 100 100" preserveAspectRatio="xMidYMid slice" focusable="false"><rect width="100" height="100" fill="#003399"/><path fill="#FFCC00" d="M80.00 36.00L80.99 38.64L83.80 38.76L81.60 40.52L82.35 43.24L80.00 41.68L77.65 43.24L78.40 40.52L76.20 38.76L79.01 38.64ZM77.32 46.00L78.31 48.64L81.12 48.76L78.92 50.52L79.67 53.24L77.32 51.68L74.97 53.24L75.72 50.52L73.52 48.76L76.33 48.64ZM70.00 53.32L70.99 55.96L73.80 56.08L71.60 57.84L72.35 60.56L70.00 59.00L67.65 60.56L68.40 57.84L66.20 56.08L69.01 55.96ZM60.00 56.00L60.99 58.64L63.80 58.76L61.60 60.52L62.35 63.24L60.00 61.68L57.65 63.24L58.40 60.52L56.20 58.76L59.01 58.64ZM50.00 53.32L50.99 55.96L53.80 56.08L51.60 57.84L52.35 60.56L50.00 59.00L47.65 60.56L48.40 57.84L46.20 56.08L49.01 55.96ZM42.68 46.00L43.67 48.64L46.48 48.76L44.28 50.52L45.03 53.24L42.68 51.68L40.33 53.24L41.08 50.52L38.88 48.76L41.69 48.64ZM40.00 36.00L40.99 38.64L43.80 38.76L41.60 40.52L42.35 43.24L40.00 41.68L37.65 43.24L38.40 40.52L36.20 38.76L39.01 38.64ZM42.68 26.00L43.67 28.64L46.48 28.76L44.28 30.52L45.03 33.24L42.68 31.68L40.33 33.24L41.08 30.52L38.88 28.76L41.69 28.64ZM50.00 18.68L50.99 21.32L53.80 21.44L51.60 23.20L52.35 25.92L50.00 24.36L47.65 25.92L48.40 23.20L46.20 21.44L49.01 21.32ZM60.00 16.00L60.99 18.64L63.80 18.76L61.60 20.52L62.35 23.24L60.00 21.68L57.65 23.24L58.40 20.52L56.20 18.76L59.01 18.64ZM70.00 18.68L70.99 21.32L73.80 21.44L71.60 23.20L72.35 25.92L70.00 24.36L67.65 25.92L68.40 23.20L66.20 21.44L69.01 21.32ZM77.32 26.00L78.31 28.64L81.12 28.76L78.92 30.52L79.67 33.24L77.32 31.68L74.97 33.24L75.72 30.52L73.52 28.76L76.33 28.64Z"/></svg></span>
+        </div>
+        <h3 class="card__title">新型食品審查進行中</h3>
+        <p class="body">歐洲食品安全局（EFSA）正在審核部分 NGP 候選菌株的新型食品申請，審查標準同樣嚴格，相關規範仍在建立中。</p>
+      </li>
+    </ul>
+  </div>
+
+  <!-- 4.5 中段橫幅（2026-12 正式圖 ngp/banner-lab：四位日本科研人員在益生菌實驗室）：同 cbm588 中段橫幅的圓角 banner＋捲動視差（data-parallax，src/js/parallax.js）
+       下方被「比較表」疊入 --overlap；人物在原圖中段，CSS 讓臉部落在橫幅「沒被疊住的可視區」中間 -->
+  <div class="ngp-banner" data-reveal>
+    <div class="ngp-banner__media" data-parallax>
+      <picture>
+        <source type="image/webp" srcset="/assets/banner-lab-CuXrZrJS.webp">
+        <img class="ngp-banner__img" src="/assets/banner-lab-iNAFT2G4.jpg" alt="次世代益生菌研究——實驗室基礎" width="3042" height="1322" loading="lazy" decoding="async">
+      </picture>
+    </div>
+  </div>
+</section>
+
+    <!-- NGP 比較表｜文案：文案全集 4.6
+     版型：重用 cbm588 的比較表元件 .compare（樣式在 cbm588/compare.css；右欄浮起白卡＝主角欄，class 沿用 .compare__cbm）
+     表頭英文小字 NEXT GENERATION 為裝飾字（非文案全集內容，同 cbm588 的 MIYARISAN 做法）。
+     表格說明（菌種 vs. 菌株）是一段知識補充，做成表格下方的輔助資訊塊（icon＋粗體小標＋說明），不用小字註記。
+     往上疊入中段橫幅（右上大圓弧＋藍色調柔影）。< 768：每個比較項目一張小卡（同 cbm588） -->
+<section class="ngp-compare" id="compare">
+  <div class="container ngp-compare__inner">
+    <div class="ngp-compare__head" data-reveal>
+      <span class="eyebrow">HEAD TO HEAD</span>
+      <h2 class="h2"><span class="text-grad">NGP</span> vs. 一般市售益生菌</h2>
+      <p class="subtitle">評比益生菌之前，先搞清楚你比的是同一類東西嗎？</p>
+    </div>
+
+    <div class="compare" data-reveal>
+      <table class="compare__table">
+        <thead>
+          <tr>
+            <th scope="col" class="compare__corner">比較項目</th>
+            <th scope="col" class="compare__other">一般市售益生菌</th>
+            <th scope="col" class="compare__cbm"><span class="compare__cbm-head"><span class="compare__cbm-en" aria-hidden="true">NEXT GENERATION</span>次世代益生菌（NGP）</span></th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">研發標準</th>
+            <td class="compare__other" data-label="一般市售益生菌">食品 / 保健食品等級</td>
+            <td class="compare__cbm" data-label="次世代益生菌（NGP）"><span class="compare__mark" aria-hidden="true"><svg><use href="#i-tick"/></svg></span>藥品等級，依 GMP 製造</td>
+          </tr>
+          <tr>
+            <th scope="row">臨床驗證</th>
+            <td class="compare__other" data-label="一般市售益生菌">通常為一般保健功效研究</td>
+            <td class="compare__cbm" data-label="次世代益生菌（NGP）"><span class="compare__mark" aria-hidden="true"><svg><use href="#i-tick"/></svg></span>正式人體臨床試驗，針對特定健康狀態</td>
+          </tr>
+          <tr>
+            <th scope="row">菌株鑑定</th>
+            <td class="compare__other" data-label="一般市售益生菌">傳統多為菌種層級，批次品質差異大</td>
+            <td class="compare__cbm" data-label="次世代益生菌（NGP）"><span class="compare__mark" aria-hidden="true"><svg><use href="#i-tick"/></svg></span>菌株層級，安全性基因確認</td>
+          </tr>
+          <tr>
+            <th scope="row">取得管道</th>
+            <td class="compare__other" data-label="一般市售益生菌">超商、藥妝店、一般藥局</td>
+            <td class="compare__cbm" data-label="次世代益生菌（NGP）"><span class="compare__mark" aria-hidden="true"><svg><use href="#i-tick"/></svg></span>醫療院所或專業醫療通路</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- 表格說明（文案全集 4.6）：「菌種 vs. 菌株：」拆成小標 -->
+    <aside class="ngp-compare__tip" data-reveal>
+      <svg class="icon" aria-hidden="true"><use href="#i-strain"/></svg>
+      <p><strong>菌種 vs. 菌株：</strong>同一個菌種下，不同菌株的特性差異可能極大。NGP 的鑑定要求到菌株層級，意味著研究者知道用的是哪一株、那株接受過什麼測試、在臨床上看到了什麼結果。</p>
+    </aside>
+  </div>
+</section>
+
+    <!-- NGP 作用機制｜文案：文案全集 4.7
+     版型（新格式）：白底、往上疊入比較表（左上大圓弧＋紅色調柔影）
+       左＝英文大字 MECHANISM＋眉標＋標題＋副標＋註（桌機 sticky，右側捲動時標題留在畫面）
+       右＝三個層級由淺入深往下排：每層左側一張主題圖（2026-12 取代原本的三段計量條圖示，使用者看不懂）：
+           01 芽孢殼右上緣與擴散光暈（ngp/mech-shell）、02 分子鏈（ngp/mech-molecule）、03 小腸（ngp/mech-gut）；層級之間用粗圓角漸層直條串起
+     < 768：圖改成滿寬橫幅放在文字上方，取消直條
+     註（科普聲明）桌機放在左欄副標下方（開頭「右側」），< 1024 改放區塊最後（開頭「以上」），小字。
+     < 1024：標題在上、層級在下（取消 sticky） -->
+<section class="ngp-mech" id="mechanism">
+  <div class="container ngp-mech__grid">
+    <div class="ngp-mech__head">
+      <div class="ngp-mech__sticky">
+        <div class="bg-word-heading" data-reveal>
+          <span class="bg-word" aria-hidden="true">MECHANISM</span>
+          <div class="ngp-mech__title">
+            <span class="eyebrow">MECHANISM</span>
+            <h2 class="h2">到了腸道之後，<br>它做的事情<span class="text-grad">不一樣</span></h2>
+          </div>
+        </div>
+        <p class="subtitle" data-reveal>NGP 與一般益生菌最根本的差距，不只是「能不能活著到腸道」</p>
+        <p class="ngp-note ngp-note--side" data-reveal>右側為學術研究方向的科普介紹，不構成任何醫療或健康建議。如有健康疑慮，請諮詢醫師。</p>
+      </div>
+    </div>
+
+    <ol class="ngp-levels">
+      <li class="ngp-level ngp-level--1" data-reveal>
+        <span class="ngp-level__media"><picture><source type="image/webp" srcset="/assets/mech-shell-BWkBF4mU.webp"><img src="/assets/mech-shell-BRd7qGUf.jpg" alt="" width="800" height="600" loading="lazy" decoding="async"></picture></span>
+        <div class="ngp-level__body">
+          <span class="ngp-level__tag">LEVEL 01</span>
+          <h3 class="ngp-level__title">結構特性</h3>
+          <p class="body">部分 NGP 候選菌株（如芽孢型）具備特殊的結構特性。科學界觀察到這類結構在不同環境條件下呈現出與一般乳酸菌不同的穩定性，是研究者深入研究此類菌株的原因之一。</p>
+        </div>
+      </li>
+      <li class="ngp-level ngp-level--2" data-reveal>
+        <span class="ngp-level__media"><picture><source type="image/webp" srcset="/assets/mech-molecule-BoYn7xDN.webp"><img src="/assets/mech-molecule-4YXRt5zG.jpg" alt="" width="800" height="600" loading="lazy" decoding="async"></picture></span>
+        <div class="ngp-level__body">
+          <span class="ngp-level__tag">LEVEL 02</span>
+          <h3 class="ngp-level__title">代謝物研究</h3>
+          <p class="body">短鏈脂肪酸（SCFA）的代謝，是 NGP 研究領域的核心方向之一。研究者目前正探索特定菌株與腸道代謝物之間的關聯性，相關基礎研究仍在持續進行中。</p>
+        </div>
+      </li>
+      <li class="ngp-level ngp-level--3" data-reveal>
+        <span class="ngp-level__media"><picture><source type="image/webp" srcset="/assets/mech-gut-fTMfqI9S.webp"><img src="/assets/mech-gut-D-b12Ay7.jpg" alt="" width="800" height="600" loading="lazy" decoding="async"></picture></span>
+        <div class="ngp-level__body">
+          <span class="ngp-level__tag">LEVEL 03</span>
+          <h3 class="ngp-level__title">腸道生態研究</h3>
+          <p class="body">腸道微生物與免疫系統的交互關係，是 NGP 研究的新興方向之一。部分研究在體外模型中探索了特定菌株的表現，進一步的人體數據仍在積累中。</p>
+        </div>
+      </li>
+    </ol>
+    <!-- < 1024 上下排：註改放在區塊最後（才跟「以上」呼應）；桌機用左欄那則「右側…」（2026-12 使用者指示） -->
+    <p class="ngp-note ngp-note--end" data-reveal>以上為學術研究方向的科普介紹，不構成任何醫療或健康建議。如有健康疑慮，請諮詢醫師。</p>
+  </div>
+</section>
+
+    <!-- NGP 適用族群｜文案：文案全集 4.8
+     版型：灰階底（--grad-sec-grey），往上疊入作用機制（右上大圓弧＋紅色調柔影）
+       標題置中（背後英文大字 WHO）＋副標；下方六個情境 3×2 白卡（2026-12 改版：左側內縮的圓角插圖 ngp/who-1～6（醫師插圖風格、淡粉底）取代 icon，右側標題＋內文（編號 2026-12 拿掉，影響文字排版））；註記置中小字。
+       插圖避開醫療背書畫面：03 化療只畫遞茶的手、05 用腸道透視、06 用研究報告。
+     上一區（作用機制）不是卡片版型，這裡用卡片不會連續（DESIGN.md 9.3）。
+     < 1440：卡片變窄 → 插圖與標題同列、內文改到下方滿寬；< 1024：2 欄；< 768：1 欄 -->
+<section class="ngp-audience" id="audience">
+  <div class="container ngp-audience__inner">
+    <div class="ngp-audience__head" data-reveal>
+      <div class="bg-word-heading">
+        <span class="bg-word" aria-hidden="true">WHO</span>
+        <div class="ngp-audience__title">
+          <span class="eyebrow">WHO NEEDS IT</span>
+          <h2 class="h2">誰應該關注<span class="text-grad">次世代益生菌</span>？</h2>
+        </div>
+      </div>
+      <p class="subtitle">如果你只是偶爾想要腸道保養，一般益生菌可能就夠了。<br class="sm-hide">但以下情境，值得重新思考手上的選擇是否真的符合你的需求。</p>
+    </div>
+
+    <ul class="audience-cards">
+      <li class="audience-card" data-reveal>
+        <span class="audience-card__pic"><picture><source type="image/webp" srcset="/assets/who-1-BeB-Si7M.webp"><img src="/assets/who-1-7TffCMRy.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"></picture></span>
+        <div class="audience-card__head"><h3 class="audience-card__title">正在使用或剛結束抗生素</h3></div>
+        <p class="body">一般乳酸菌在抗生素環境下存活率極低，這個族群最需要腸道菌相的積極支持。</p>
+      </li>
+      <li class="audience-card" data-reveal>
+        <span class="audience-card__pic"><picture><source type="image/webp" srcset="/assets/who-2-C_-WfLVo.webp"><img src="/assets/who-2-jzL0F7LR.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"></picture></span>
+        <div class="audience-card__head"><h3 class="audience-card__title">慢性腸胃困擾</h3></div>
+        <p class="body">腸躁症、長期消化不穩定、反覆脹氣，反映的是腸道菌相的深層失衡，需要能影響腸道環境的機制性支撐。</p>
+      </li>
+      <li class="audience-card" data-reveal>
+        <span class="audience-card__pic"><picture><source type="image/webp" srcset="/assets/who-3-Df-ZWE-Z.webp"><img src="/assets/who-3-BE8lapz2.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"></picture></span>
+        <div class="audience-card__head"><h3 class="audience-card__title">正在進行化療或免疫治療</h3></div>
+        <p class="body">此類醫療介入對腸道菌相的影響顯著，是 NGP 臨床研究最活躍的應用方向之一。</p>
+      </li>
+      <li class="audience-card" data-reveal>
+        <span class="audience-card__pic"><picture><source type="image/webp" srcset="/assets/who-4-BRcrVaGm.webp"><img src="/assets/who-4-BL2R_UZj.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"></picture></span>
+        <div class="audience-card__head"><h3 class="audience-card__title">免疫相關困擾</h3></div>
+        <p class="body">過敏體質或反覆感染，在腸道菌相與免疫系統的交互影響上，正是 NGP 研究最前沿的方向之一。</p>
+      </li>
+      <li class="audience-card" data-reveal>
+        <span class="audience-card__pic"><picture><source type="image/webp" srcset="/assets/who-5-CFxZY98N.webp"><img src="/assets/who-5-BVFdzb9G.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"></picture></span>
+        <div class="audience-card__head"><h3 class="audience-card__title">腸道反覆感染、菌相不穩定</h3></div>
+        <p class="body">需要的不只是數量補充，而是能幫助重建穩定菌相生態的選擇。</p>
+      </li>
+      <li class="audience-card" data-reveal>
+        <span class="audience-card__pic"><picture><source type="image/webp" srcset="/assets/who-6-Bd69Xc_D.webp"><img src="/assets/who-6-CQ922IH_.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"></picture></span>
+        <div class="audience-card__head"><h3 class="audience-card__title">要求有實證支撐的選擇</h3></div>
+        <p class="body">如果你希望有正式發表的人體臨床試驗數據作為依據，NGP 的框架才能提供這個基礎。</p>
+      </li>
+    </ul>
+
+    <p class="ngp-note ngp-audience__note" data-reveal>以上情境不代表你現在一定要換什麼產品，也不取代醫師的評估。如有長期健康困擾，最重要的第一步仍是諮詢醫師。</p>
+  </div>
+</section>
+
+    <!-- NGP 如何辨認 NGP＋行動呼籲｜文案：文案全集 4.9＋4.10｜素材：NGP-IDENTIFY（原稿 strain-cbm.png）
+     版型：藍紫底（--grad-sec-evidence＋頂部細菌紋理，同 cbm588 臨床實證），往上疊入適用族群（左上大圓弧＋藍色調柔影）
+       ① 標題列：英文大字＋眉標＋標題（右側副標「是否為次世代，先問三個問題。」2026-12 依使用者指示拿掉）
+       ② 左＝三張對應圖（桌機 sticky，捲到哪一題就淡入那張：Q1 研究數據螢幕／Q2 藥廠無塵室／Q3 試管滴管，ngp/identify-1～3，切換見 src/js/ngp-identify.js），右＝三個問題往下捲；每題＝眉標 QUESTION 0X＋標題＋內文＋輔助資訊塊（2026-12 由粉漸層底改白卡：藍紫底上粉底配粉色長條／字太難讀）：
+          Q1：左「通過條件完整度 3 / 3」＋進度條、右勾選清單（重用首頁 .criteria-facts--split／.criteria-checks）
+          Q2：四條 GMP 刻度長條（項目｜八格長條（外框內）＋及格線｜值），進入畫面一格一格亮起
+          Q3：鑑定狀態表（鑑定項目／狀態，狀態＝白圓勾膠囊）＋底註
+       ③ 藥師引言（共用 ngp/quote.css，.ngp-quote--pharmacist）
+       ④ CTA 色帶（同 cbm588，收在本區塊底部）＋免責聲明小字
+     原稿 <strong>（國際具代表性之期刊）改用 .text-mark 螢光底線。
+     < 1024：左圖隱藏，改成每題上方一張 16:9 對應圖（.ngp-question__pic） -->
+<section class="ngp-identify" id="identify">
+  <div class="home-evidence__bg ngp-identify__bg" aria-hidden="true"><picture><source type="image/webp" srcset="/assets/choose-bacillus-BxalckkS.webp"><img src="/assets/choose-bacillus-CvWB3ouX.jpg" alt="" loading="lazy" decoding="async"></picture></div>
+  <div class="container ngp-identify__inner">
+    <header class="ngp-identify__head">
+      <div class="bg-word-heading" data-reveal>
+        <span class="bg-word bg-word--blue" aria-hidden="true">IDENTIFY</span>
+        <div class="ngp-identify__title">
+          <span class="eyebrow">HOW TO IDENTIFY</span>
+          <h2 class="h2">怎麼辨認一個<br class="sm-only">真正的 <span class="text-grad">NGP</span>？</h2>
+        </div>
+      </div>
+    </header>
+
+    <div class="ngp-identify__grid">
+      <div class="ngp-identify__media" data-reveal>
+        <div class="ngp-identify__figure">
+          <picture class="ngp-identify__slide is-active" data-q="0"><source type="image/webp" srcset="/assets/identify-1-BXg_c0tf.webp"><img src="/assets/identify-1-C2IOLWVD.jpg" alt="" width="1200" height="1200" loading="lazy" decoding="async"></picture>
+          <picture class="ngp-identify__slide" data-q="1"><source type="image/webp" srcset="/assets/identify-2-DRvQHhpy.webp"><img src="/assets/identify-2-D_8poljV.jpg" alt="" width="1200" height="1200" loading="lazy" decoding="async"></picture>
+          <picture class="ngp-identify__slide" data-q="2"><source type="image/webp" srcset="/assets/identify-3-0GZNleKW.webp"><img src="/assets/identify-3-I_tpfsOV.jpg" alt="" width="1200" height="1200" loading="lazy" decoding="async"></picture>
+        </div>
+      </div>
+
+      <ol class="ngp-questions">
+        <!-- 卡片 1 -->
+        <li class="ngp-question" data-reveal>
+          <span class="ngp-question__pic" aria-hidden="true"><picture><source type="image/webp" srcset="/assets/identify-1-BXg_c0tf.webp"><img src="/assets/identify-1-C2IOLWVD.jpg" alt="" width="1200" height="1200" loading="lazy" decoding="async"></picture></span>
+          <span class="eyebrow">QUESTION 01</span>
+          <h3 class="ngp-question__title">有人體臨床試驗嗎？</h3>
+          <p class="body">不是動物實驗，不是含糊的「研究顯示」，而是在<strong class="text-mark text-mark--wrap">國際具代表性之期刊</strong>上發表的人體試驗。</p>
+          <div class="criteria-facts criteria-facts--split ngp-question__facts">
+            <div class="criteria-facts__fig criteria-facts__fig--center">
+              <span class="criteria-facts__label">通過條件完整度</span>
+              <span class="criteria-facts__value">3 / 3</span>
+              <span class="criteria-facts__bar meter meter--brand ngp-grow" role="progressbar" aria-valuenow="3" aria-valuemin="0" aria-valuemax="3" aria-label="通過條件完整度"><i class="meter__fill" style="--w:100%"></i></span>
+            </div>
+            <div class="criteria-facts__side">
+              <ul class="criteria-checks">
+                <li><span class="criteria-checks__tick"><svg aria-hidden="true"><use href="#i-tick"/></svg></span>國際指標學術期刊發表</li>
+                <li><span class="criteria-checks__tick"><svg aria-hidden="true"><use href="#i-tick"/></svg></span>明確實驗設計，有對照組</li>
+                <li><span class="criteria-checks__tick"><svg aria-hidden="true"><use href="#i-tick"/></svg></span>資料公開，可自行查核</li>
+              </ul>
+            </div>
+          </div>
+        </li>
+
+        <!-- 卡片 2：2026-12 改成八格刻度長條（原稿 97／94／100／98% 太接近、看不出差別）：
+             依原稿高低排序（可驗 94 ＜ 嚴格 97 ＜ 通過 98 ＜ 完整 100）：可驗＝5 格（剛好碰到第 5 格後的及格線）、嚴格＝6、通過＝7、完整＝8 -->
+        <li class="ngp-question" data-reveal>
+          <span class="ngp-question__pic" aria-hidden="true"><picture><source type="image/webp" srcset="/assets/identify-2-DRvQHhpy.webp"><img src="/assets/identify-2-D_8poljV.jpg" alt="" width="1200" height="1200" loading="lazy" decoding="async"></picture></span>
+          <span class="eyebrow">QUESTION 02</span>
+          <h3 class="ngp-question__title">符合藥品等級 GMP 嗎？</h3>
+          <p class="body">藥品工廠的品管要求遠高於食品工廠，每批活菌數、穩定性與一致性都在可驗證的規格範圍內。</p>
+          <div class="ngp-facts">
+            <ul class="gmp-bars">
+              <li class="gmp-bars__row"><span class="gmp-bars__name">活菌數控管</span><span class="seg-bar" data-v="6" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span><span class="gmp-bars__value">嚴格</span></li>
+              <li class="gmp-bars__row"><span class="gmp-bars__name">批次一致性</span><span class="seg-bar" data-v="5" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span><span class="gmp-bars__value">可驗</span></li>
+              <li class="gmp-bars__row"><span class="gmp-bars__name">製程追溯</span><span class="seg-bar" data-v="8" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span><span class="gmp-bars__value">完整</span></li>
+              <li class="gmp-bars__row"><span class="gmp-bars__name">規格驗證</span><span class="seg-bar" data-v="7" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span><span class="gmp-bars__value">通過</span></li>
+            </ul>
+          </div>
+        </li>
+
+        <!-- 卡片 3 -->
+        <li class="ngp-question" data-reveal>
+          <span class="ngp-question__pic" aria-hidden="true"><picture><source type="image/webp" srcset="/assets/identify-3-0GZNleKW.webp"><img src="/assets/identify-3-I_tpfsOV.jpg" alt="" width="1200" height="1200" loading="lazy" decoding="async"></picture></span>
+          <span class="eyebrow">QUESTION 03</span>
+          <h3 class="ngp-question__title">菌株有明確鑑定嗎？</h3>
+          <p class="body">知道完整菌株名稱，且基因序列已發表分析，確認不含已知有害成分。</p>
+          <div class="ngp-facts">
+            <table class="id-table">
+              <thead>
+                <tr><th scope="col">鑑定項目</th><th scope="col">狀態</th></tr>
+              </thead>
+              <tbody>
+                <tr><th scope="row">菌株層級命名</th><td><span class="id-table__status"><span class="criteria-checks__tick"><svg aria-hidden="true"><use href="#i-tick"/></svg></span>已確認</span></td></tr>
+                <tr><th scope="row">基因序列發表</th><td><span class="id-table__status"><span class="criteria-checks__tick"><svg aria-hidden="true"><use href="#i-tick"/></svg></span>公開可查</span></td></tr>
+                <tr><th scope="row">無毒素基因確認</th><td><span class="id-table__status"><span class="criteria-checks__tick"><svg aria-hidden="true"><use href="#i-tick"/></svg></span>通過</span></td></tr>
+              </tbody>
+            </table>
+            <p class="ngp-facts__foot">沒有這份紀錄，所謂的「安全」只是廠商自我聲明。</p>
+          </div>
+        </li>
+      </ol>
+    </div>
+
+    <!-- 引言框（文案全集 4.9） -->
+    <blockquote class="ngp-quote ngp-quote--pharmacist" data-reveal>
+      <span class="ngp-quote__figure" aria-hidden="true">
+        <picture><source type="image/webp" srcset="/assets/pharmacist-B5Wdga0f.webp"><img src="/assets/pharmacist-Br_wcYtb.png" alt="" width="400" height="694" loading="lazy" decoding="async"></picture>
+      </span>
+      <div class="ngp-quote__bubble">
+        <span class="ngp-quote__mark" aria-hidden="true">“</span>
+        <p>三個條件都符合的，才算<span class="text-grad">次世代益生菌（NGP）</span>。這樣的產品，通常不會在超商貨架上看到。</p>
+      </div>
+    </blockquote>
+
+    <!-- 行動呼籲：文案全集 4.10（同 cbm588，收在本區塊底部的 CTA 色帶） -->
+    <div class="ngp-identify__cta">
+      <div class="cta-card" id="cta" data-reveal>
+        <span class="cta-card__ring" aria-hidden="true"></span>
+        <span class="cta-card__ring cta-card__ring--sm" aria-hidden="true"></span>
+        <div class="cta-card__copy">
+          <h2 class="cta-card__title">想進一步了解次世代益生菌？</h2>
+          <p class="cta-card__text">透過 LINE 聯絡我們，由專業人員提供相關資訊</p>
+        </div>
+        <div class="btn-group">
+          <a class="btn btn--invert btn--arrow" href="https://lin.ee/RuxohDy" target="_blank" rel="noopener">LINE 聯絡我們<span class="btn__arrow"><svg aria-hidden="true"><use href="#i-arrow"/></svg></span></a>
+          <a class="btn btn--ghost" href="index.html">回首頁</a>
+        </div>
+      </div>
+      <p class="ngp-note ngp-identify__disclaimer">本頁內容為衛教資訊參考，不構成醫療建議。如有健康疑慮，請諮詢醫師。</p>
+    </div>
+  </div>
+</section>
+
+  </main>
+
+  <!-- 全站 Footer｜文案：文案全集 1.3（法規字號不可刪改） -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="site-footer__grid">
+      <div class="site-footer__brand">
+        <picture><source type="image/webp" srcset="/assets/logo-richever-exclusive-BkD6ttbd.webp"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAPAAAABiCAMAAABZJa7oAAAARVBMVEVMaXH///////////////////////////////////////////////////////////////////////////////////////+Gg3WpAAAAFnRSTlMAGdy0BIzpAfv+DSrPPvRPp4FvX8KcyOhS5wAAAAlwSFlzAAALEgAACxIB0t1+/AAADMxJREFUeNrVXIm2rKgOdUABJ5z//1NfElBBcTylfR+91l19qihgk5CEDATBceMM/83yUrVdk/yrre06VYaM1suDx41z/HGmmrqPhBj/7SaqIk7aXK/7OVym6qKiAaWQP1iWFJV4p9HqZNo3OX8GGViDhU0qDFRZVVX691bhUL8nr8SmUQsRq4yWf4+8LGBlbdDKtKgbled/OB3TsHnbV6OQb/E14oYNjbrQCJ/r7BzkQwVoYW1p3JZsYvI/tgDYpuxhXe+dZSL2WHTZDb6GnlmTAnPAZhVtzpDgjPG/E5gGgrHfFoDIlr26jBjYvyzwSIzwq4wW+Qus1vAKdvNlmS3GarhIZOC6Bpl5FJHif1Rse/KhTB+LLukRzjtEjsoriFkQxnAQxJg2mdHEP28sUNUo3+ZrEF/tubSG3Y/w4I91HrBX0OpZ2qc4qtpp0RHkUSQgrs/2PkW1IVrG38OLcrF+RGLg0wwIMTUWHA4DfFpnh4g58hoc31Td1GO3AQf5o2NMgLk1zPG+AeI+DNgRfYU0nXjwamNB98QA0YCvUpgOcrHP1YgXu9RnjP8TEmfxA910k8KEeJertbaADux9vNPuvg4YVPI4+I0mFuQRnt9v8OJ8D0j8ADAc0canjzWPnRzyH5/i+yR+ABiVrAp8gBuUIsVXeHHG4hPA0CPNN4hBIZFaL7/hZz1lO45fAIYu/VrrAENH+EX3HV5o4W0D8xlg6NOsGJcFA57ugX+JN+DDNcBybmINeIBzOLcjpi4dxKSRxJGOfoeny7tyekVhdpHCME3MnI1iqCKEsnfhigPjr4DDS2JLRFaLXQon9nf7JwSob4MjOw808E1vH/pB/uIKgd8N5yRGdgyt5s6W2V/1+6M57AsSC7tGjuxm4Wmz9pq/Z1B7lYrfcXFkyYhRWYAV9kwsmuNtJjprRd/39dCq8Kn3m125MxFgtneOrIsEPwQMJobF0r2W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" alt="RICHEVER Exclusive Distributor"></picture>
+        <p>Exclusive Distributor：RICHEVER<br>Manufacturer：ミヤリサン製薬株式会社<br>Miyarisan®日本原廠醫療級整腸益生菌<br>衛署藥輸字第014618號<br>高市衛藥廣字第11008003號</p>
+      </div>
+      <div class="site-footer__col">
+        <span class="site-footer__heading">產品資訊</span>
+        <a href="product.html">妙利散® BM</a>
+        <a href="cbm588.html">CBM588 宮入菌</a>
+        <a href="cbm588.html">臨床研究</a>
+        <a href="product.html">使用說明</a>
+      </div>
+      <div class="site-footer__col">
+        <span class="site-footer__heading">聯絡我們</span>
+        <a href="twstore.html">購買通路查詢</a>
+        <a href="https://lin.ee/RuxohDy" target="_blank" rel="noopener">醫療專業諮詢</a>
+        <a href="https://lin.ee/RuxohDy" target="_blank" rel="noopener">消費者服務</a>
+        <a href="https://richever.com.tw/" target="_blank" rel="noopener">台灣總代理裕心企業</a>
+      </div>
+    </div>
+    <div class="site-footer__bottom">
+      <span>© 2026 RICHEVER Exclusive Distributor. All rights reserved. 藥品請依指示使用。</span>
+      <!-- 妙利散 MIYARISAN 主 Logo（素材：logo2.svg，已最佳化：只保留單一路徑，顏色改由 CSS 控制）
+     顏色跟著 CSS color 走（fill="currentColor"）：header 用 Logo 紅、footer 用白色
+     用法：在頁面寫 include 這個檔案，並傳入 class（例如 site-header__logo-svg） -->
+<svg class="logo site-footer__logo" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 229.02 79.11" role="img" aria-label="妙利散® MIYARISAN"><path fill="currentColor" fill-rule="evenodd" d="M114.49,79.11C65.19,79.11,0,69.15,0,51.07c0-7.17,11.4-13.2,28.13-17.81-4.24-3.41-6.96-8.7-6.96-14.65C21.17,8.36,29.32,0,39.35,0s18.18,8.36,18.18,18.61c0,3.27-.83,6.35-2.28,9.03,19.23-2.99,40.63-4.61,59.24-4.61,47.65,0,114.52,9.48,114.52,28.04s-69.88,28.04-114.52,28.04ZM24.32,67.14h5.94l3.11-17.38,3.31,13.55-.04.14h.08l.9,3.69h3.74l5.43-16.43.99,16.43h5.47l-1.56-28.45h-5.75l-6.09,18.53-3.99-18.53h-6.18l-5.38,28.45ZM56.56,18.61c0-9.48-7.36-17.16-16.53-17.55v2.66c7.73.38,13.58,7.03,13.58,15.03s-5.75,13.64-13.01,14.54v-.99c6.54-.9,12.06-6.2,12.06-13.69s-5.8-13.96-13.3-13.96-13.64,6.28-13.64,13.96c0,6.66,4.89,12.92,11.79,13.6v.99c-7.44-.69-12.75-7.36-12.75-14.6,0-7.69,5.73-13.98,13.04-14.79V1.16c-8.75.81-15.65,8.29-15.65,17.45,0,9.72,7.72,17.64,17.21,17.64s17.21-7.92,17.21-17.64ZM59.66,38.69l-4.9,28.49h5.33l4.89-28.49h-5.32ZM83.53,38.69l-5.75,8.22-.26.38c-.29.42-.77,1.11-1.28,1.89-.17-.51-.36-1.08-.62-1.83l-3.06-8.67h-6.05l5.96,16.35-2.09,12.14h5.34l2-11.73,12.17-16.76h-6.36ZM98.08,38.69h-4.81l-13.68,28.49h5.72l3.66-7.89h6.78l1.07,7.89h5.69l-4.43-28.49ZM122.84,39.52c-1.52-.76-3.1-.83-4.59-.83h-10.27l-4.9,28.49h5.33l1.97-11.44h2.1c1.66,0,2.22,0,3.98,5.22l2.08,6.22h6.15l-3.02-8.77c-.58-1.71-1.19-2.86-1.81-3.68,3.15-1.21,5.18-3.79,5.82-7.45.59-3.5-.51-6.55-2.84-7.77ZM131.83,38.69l-4.91,28.49h5.32l4.91-28.49h-5.32ZM155.25,40.79c-1.39-1.64-3.53-2.5-6.22-2.5-5,0-8.92,3.3-9.76,8.21-1.09,6.34,4.01,7.88,6.44,8.62,4.35,1.37,4.86,1.77,4.57,3.48-.43,2.46-2.71,3.34-4.69,3.34-.75,0-3.24-.17-3.77-2.36-.14-.55-.17-1.28-.07-2.17l.16-1.6-5.21.61-.14,1.17c-.09.7-.24,1.88,0,3.38.74,4.4,3.64,6.63,8.63,6.63s9.36-3.62,10.27-8.8c1.17-6.82-4.16-8.38-7.69-9.42-3.64-1.05-3.55-1.58-3.36-2.64.43-2.52,3.1-2.79,4.23-2.79s1.98.26,2.44.76c.61.69.58,1.9.5,2.75l-.15,1.55,5.19-.48.15-1.01c.4-2.77-.12-5.1-1.5-6.73ZM172.71,38.69h-4.83l-13.68,28.49h5.73l3.65-7.89h6.79l1.09,7.89h5.68l-4.43-28.49ZM197.03,38.69l-2.75,15.99-6.25-15.99h-4.75l-4.3,28.49h4.87l2.77-17.39,7.5,17.39h4.25l3.78-28.49h-5.12ZM168.78,48.23c.03-.06.06-.13.09-.19.01.07.02.15.04.23l.74,5.71h-3.6l2.73-5.75ZM118.62,49.61c-.98.47-1.7.47-2.88.47h-4.39l1.03-5.94h5.51c.96,0,1.51.13,1.98.5.38.27.69,1.09.5,2.2-.21,1.19-.96,2.38-1.73,2.77ZM94.16,48.23c.03-.07.06-.14.09-.2.01.08.02.16.04.24l.75,5.71h-3.6l2.72-5.75ZM28.38,20.44l-.08-.59s8.7-.05,9.56-.05v-2.93c-.86,0-9.52.05-9.52.05l.12-.59c.03-.12,2-9.11,10.88-9.11s10.85,8.93,10.85,8.99l.13.62s-9.06-.06-10.15-.08v3.08c1.1.03,10.2.04,10.2.04l-.07.56c-.01.09-1.51,9.52-10.96,9.52s-10.96-9.45-10.97-9.54ZM49.08,15.82c-.43-1.55-2.43-7.59-9.73-7.59s-9.39,6.09-9.77,7.56c1.27,0,18.35.03,19.5.03ZM49.22,20.89c-1.06,0-18.6-.02-19.65,0,.44,1.91,2.4,8.11,9.77,8.11s9.43-6.18,9.87-8.1ZM194.56,26.42c-.75.44-1.56.67-2.42.67s-1.66-.23-2.4-.68c-.75-.45-1.34-1.06-1.78-1.82-.43-.76-.65-1.59-.65-2.47s.21-1.7.65-2.46c.44-.77,1.04-1.38,1.79-1.81.75-.45,1.55-.67,2.4-.67s1.69.22,2.43.67c.75.45,1.33,1.06,1.76,1.83.43.77.64,1.6.64,2.48s-.21,1.7-.65,2.46c-.43.76-1.03,1.36-1.78,1.81ZM195.77,20.01c-.37-.67-.88-1.2-1.52-1.58-.64-.39-1.33-.59-2.08-.59-1.15,0-2.14.42-2.95,1.25-.83.83-1.24,1.85-1.24,3.04,0,.75.18,1.46.56,2.12.37.66.88,1.19,1.53,1.57.65.39,1.34.58,2.1.58,1.12,0,2.09-.41,2.92-1.24.82-.83,1.23-1.85,1.23-3.05,0-.74-.19-1.44-.55-2.11ZM193.56,24.1l-.05-.69c-.02-.35-.09-.57-.21-.68-.12-.11-.42-.16-.88-.16h-1.4v2.37h-.88v-5.69h2.32c.7,0,1.2.12,1.51.37.31.24.47.66.47,1.24s-.24.99-.69,1.25c.22.11.38.25.48.4.1.15.15.45.15.89v.65c0,.27.07.51.2.74l.09.15h-.99c-.06-.22-.1-.49-.12-.84ZM193.3,20.24c-.17-.12-.45-.18-.85-.18h-1.42v1.69h1.37c.4,0,.7-.06.88-.18.18-.13.29-.35.29-.67s-.09-.53-.26-.66Z"/></svg>
+
+    </div>
+  </div>
+</footer>
+
+
+</body>
+</html>
