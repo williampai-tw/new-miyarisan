@@ -14,8 +14,8 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chiron+GoRound+TC:wght@400;700;900&family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@600;700;900&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap">
 
-  <script type="module" crossorigin src="/new-miyarisan/assets/main-l8SpykWC.js"></script>
-  <link rel="stylesheet" crossorigin href="/new-miyarisan/assets/main-DBk5bD3t.css">
+  <script type="module" crossorigin src="/new-miyarisan/assets/main-nw-5MZJr.js"></script>
+  <link rel="stylesheet" crossorigin href="/new-miyarisan/assets/main-DNFjSBYy.css">
 </head>
 <!-- 醫療酪酸菌頁｜文案：文案全集第 3 節｜區塊順序同設計簡報第 4 節（C1–C10）
      圖片目前都是素材預留框（.ph，樣式：components/asset-placeholder.css），框內標了素材編號、比例尺寸與建議畫面 -->
@@ -31,7 +31,18 @@
       <stop offset="0" stop-color="#BB0138"/>
       <stop offset="1" stop-color="#E5368D"/>
     </linearGradient>
+    <!-- 警告用深橘黃漸層（＝ tokens --c-warn-1 → --c-warn-2；SVG 內不能用 CSS 變數，改色要一起改） -->
+    <linearGradient id="grad-warn" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F5A50A"/>
+      <stop offset="1" stop-color="#DC5A0C"/>
+    </linearGradient>
   </defs>
+
+  <!-- 警告：圓角實心三角＋白色驚嘆號（FAQ 網路販售警示） -->
+  <symbol id="i-warning" viewBox="0 0 24 24">
+    <path fill="url(#grad-warn)" d="M10.27 3.1a2 2 0 0 1 3.46 0l8.5 14.9A2 2 0 0 1 20.5 21h-17a2 2 0 0 1-1.73-3l8.5-14.9z"/>
+    <path fill="none" stroke="#fff" stroke-linecap="round" style="stroke-width:calc(var(--ic-sw,1.8) * 1.2)" d="M12 9v4.6 M12 17.3h.01"/>
+  </symbol>
 
   <!-- 日本：富士山＋旭日（強調「日本」形象，用於日本原廠製造） -->
   <symbol id="i-japan" viewBox="0 0 24 24">
@@ -96,6 +107,36 @@
   <symbol id="i-thermo" viewBox="0 0 24 24">
     <path fill="url(#grad-brand)" d="M12 1.8a3.4 3.4 0 0 1 3.4 3.4v8.3a5.4 5.4 0 1 1-6.8 0V5.2A3.4 3.4 0 0 1 12 1.8z"/>
     <path fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" style="stroke-width:var(--ic-sw,1.8)" d="M12 6.4v8.4 M12 17.6h.01"/>
+  </symbol>
+
+  <!-- 湯匙＋粉末（NGP 存活比較圖「吃下去」） -->
+  <symbol id="i-spoon" viewBox="0 0 24 24">
+    <ellipse fill="url(#grad-brand)" cx="8.6" cy="15" rx="6.6" ry="4.6" transform="rotate(-28 8.6 15)"/>
+    <path fill="none" stroke="url(#grad-brand)" stroke-linecap="round" stroke-width="2.6" d="M13.4 11.6 21 4.4"/>
+    <path fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" style="stroke-width:var(--ic-sw,1.8)" d="M5 15.6c1.6-2.4 4.4-3.8 7.2-3.6 M12.4 4.6h.01 M15.2 2.8h.01 M10.2 2.4h.01"/>
+  </symbol>
+
+  <!-- 腸道：大腸外框＋小腸盤繞線（NGP 存活比較圖「腸道」） -->
+  <symbol id="i-gut" viewBox="0 0 24 24">
+    <path fill="url(#grad-brand)" d="M6.2 2.6h11.6a3.4 3.4 0 0 1 3.4 3.4v9.2a6.2 6.2 0 0 1-6.2 6.2h-1.4v-1.2a1.6 1.6 0 0 0-3.2 0v1.2H9A6.2 6.2 0 0 1 2.8 15.2V6a3.4 3.4 0 0 1 3.4-3.4z"/>
+    <path fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" style="stroke-width:var(--ic-sw,1.8)" d="M7.2 7.4h9.4a1.7 1.7 0 0 1 0 3.4H7.4a1.7 1.7 0 0 0 0 3.4h9.2a1.7 1.7 0 0 1 0 3.4"/>
+  </symbol>
+
+  <!-- 地圖定位點（購買通路：藥局地址） -->
+  <symbol id="i-pin" viewBox="0 0 24 24">
+    <path fill="url(#grad-brand)" d="M12 1.8a7.6 7.6 0 0 1 7.6 7.6c0 5.2-5.6 10.8-6.8 12a1.1 1.1 0 0 1-1.6 0c-1.2-1.2-6.8-6.8-6.8-12A7.6 7.6 0 0 1 12 1.8z"/>
+    <circle fill="none" stroke="#fff" cx="12" cy="9.4" r="2.6" style="stroke-width:var(--ic-sw,1.8)"/>
+  </symbol>
+
+  <!-- 電話（購買通路：藥局電話） -->
+  <symbol id="i-phone" viewBox="0 0 24 24">
+    <path fill="url(#grad-brand)" d="M7.2 2.2c.6 0 1.1.4 1.3 1l1.1 3.6c.2.6 0 1.2-.5 1.6L7.4 9.8a12.6 12.6 0 0 0 6.8 6.8l1.4-1.7c.4-.5 1-.7 1.6-.5l3.6 1.1c.6.2 1 .7 1 1.3v3a2 2 0 0 1-2.1 2C10.4 21.2 2.8 13.6 2.2 4.3a2 2 0 0 1 2-2.1z"/>
+  </symbol>
+
+  <!-- 商店（購買通路：連鎖通路卡） -->
+  <symbol id="i-store" viewBox="0 0 24 24">
+    <path fill="url(#grad-brand)" d="M4.6 2.8h14.8l2.2 5.6a3.2 3.2 0 0 1-5.4 2.6 3.2 3.2 0 0 1-4.2 0 3.2 3.2 0 0 1-4.2 0 3.2 3.2 0 0 1-5.4-2.6z M4.2 12.6a4.8 4.8 0 0 0 3.6-.4 4.8 4.8 0 0 0 4.2 0 4.8 4.8 0 0 0 4.2 0 4.8 4.8 0 0 0 3.6.4V20a1.4 1.4 0 0 1-1.4 1.4H5.6A1.4 1.4 0 0 1 4.2 20z"/>
+    <path fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" style="stroke-width:var(--ic-sw,1.8)" d="M10 21.2v-4a2 2 0 0 1 4 0v4"/>
   </symbol>
 
   <!-- 純線條勾勾（顏色、粗細由使用處的 CSS stroke 決定） -->
@@ -175,7 +216,8 @@
   <main>
     <!-- CBM588 Hero｜文案：文案全集 3.1｜素材：CBM-HERO-BG（背景）、CBM-HERO-STRAIN（左側菌株主視覺）
      版型：同首頁的圓角 banner（左右各留白邊），文案依原稿「左側圖片」改為左圖右文；
-     左側主視覺後方疊粗圓環（呼應包裝圓圈）。
+     左側主視覺＝顯微鏡視野（2026-12 v3）：銀灰金屬目鏡框＋內圈刻度、銀白鏡片（內陰影＋邊緣亮弧）；
+     原本的粉紅粗圓環被客戶反映像女性私密保養品，已移除（外框、刻度、鏡片反光都是 hero.css 的偽元素）。
      背景：腸道絨毛 3D 圖極淡疊在粉色漸層上，往上淡出（只隱約看出絨毛，避免不適感）。
      圓圈：菌株增生五階段輪播（stage1→5，每張 5 秒），細胞縮在圓圈內；
      菌體有微小不規則位移（hero.css 的 cbm-cell-*）。
@@ -190,16 +232,6 @@
 
   <div class="cbm-hero__grid">
     <div class="cbm-hero__visual">
-      <svg class="cbm-hero__ring" viewBox="0 0 500 500" aria-hidden="true">
-        <defs>
-          <linearGradient id="cbm-ring-grad" x1="0" y1="1" x2="1" y2="0">
-            <stop offset="0" stop-color="#BB0138"/>
-            <stop offset=".55" stop-color="#E5368D"/>
-            <stop offset="1" stop-color="#C9B2E6"/>
-          </linearGradient>
-        </defs>
-        <circle cx="250" cy="250" r="239" stroke-width="22" stroke="url(#cbm-ring-grad)"/><!-- 粗度 44 → 22（2026-11 使用者指示減半）；r 239＝外緣貼齊 SVG 邊，內緣貼白圈的位置由 hero.css 計算 -->
-      </svg>
       <div class="cbm-hero__strain" role="img" aria-label="CBM588 酪酸菌菌株">
         <!-- 襯底：細胞流體氛圍（純 CSS）＝慢轉的柔光流、中央白光（讓 multiply 疊上的細胞不那麼深）、斜向排列的小囊泡 pattern、往上飄的微粒 -->
         <div class="cbm-hero__fluid" aria-hidden="true"><span class="cbm-hero__fluid-flow"></span><span class="cbm-hero__fluid-glow"></span><span class="cbm-hero__fluid-vesicle"></span><span class="cbm-hero__fluid-dust"></span></div>
@@ -265,7 +297,7 @@
         </div>
         <!-- 產品大小盒（靜態，擺法同首頁 pack-stack 的完成狀態，不含內包裝） -->
         <div class="cbm-criteria__packs" role="img" aria-label="妙利散 BM 產品包裝">
-          <picture><source type="image/webp" srcset="/new-miyarisan/assets/pack-large-EZof9qDq.webp"><img class="cbm-criteria__pack-large" src="/new-miyarisan/assets/pack-large-BP_WQuV5.png" alt="" width="720" height="826" loading="lazy" decoding="async"></picture>
+          <picture><source type="image/webp" srcset="/new-miyarisan/assets/pack-large-DbzrnRnH.webp"><img class="cbm-criteria__pack-large" src="/new-miyarisan/assets/pack-large-D109dDd_.png" alt="" width="720" height="695" loading="lazy" decoding="async"></picture>
           <picture><source type="image/webp" srcset="/new-miyarisan/assets/pack-small-BLSab3fW.webp"><img class="cbm-criteria__pack-small" src="/new-miyarisan/assets/pack-small-BBuFS2m5.png" alt="" width="1000" height="461" loading="lazy" decoding="async"></picture>
         </div>
       </div>
@@ -274,7 +306,7 @@
     <ol class="cbm-criteria__list">
       <li class="cbm-criteria__item" data-reveal>
         <figure class="cbm-criteria__thumb">
-          <picture><source type="image/webp" srcset="/new-miyarisan/assets/crit-strain-D96cBOSO.webp"><img src="/new-miyarisan/assets/crit-strain-CvvAnudA.jpg" alt="菌株身份精確可追溯" width="440" height="440" loading="lazy" decoding="async"></picture>
+          <picture><source type="image/webp" srcset="/new-miyarisan/assets/crit-strain-BWl8tTW9.webp"><img src="/new-miyarisan/assets/crit-strain-ZOTciiGZ.jpg" alt="菌株身份精確可追溯" width="440" height="440" loading="lazy" decoding="async"></picture>
         </figure>
         <div class="cbm-criteria__body">
           <span class="cbm-criteria__num">01</span>
@@ -357,7 +389,7 @@
       <article class="dual-card">
         <div class="dual-card__media">
           <!-- 原圖 4:3（2026-11 換成芽孢防護層＋強酸氣泡版），cover 裁成 16:10；object-position 讓菌體留在框內（features.css .dual-card__img--spore） -->
-          <picture><source type="image/webp" srcset="/new-miyarisan/assets/dual-spore-xaebNPeU.webp"><img class="dual-card__img dual-card__img--spore" src="/new-miyarisan/assets/dual-spore-ByhLIL4Q.jpg" alt="CBM588 芽孢防護層抵抗強酸環境" width="1360" height="1020" loading="lazy" decoding="async"></picture>
+          <picture><source type="image/webp" srcset="/new-miyarisan/assets/dual-spore-DAE9jNV7.webp"><img class="dual-card__img dual-card__img--spore" src="/new-miyarisan/assets/dual-spore-CwXaOkXO.jpg" alt="CBM588 芽孢防護層抵抗強酸環境" width="1360" height="958" loading="lazy" decoding="async"></picture>
         </div>
         <div class="dual-card__body">
           <div class="dual-card__head"><span class="eyebrow">SPORE FORMING</span><h3 class="card__title">芽孢菌 — 休眠防護，甦醒萌發</h3></div>
@@ -375,6 +407,7 @@
     <!-- CBM588 比較表｜文案：文案全集 3.6
      版型：主流「方案比較表」——左欄比較項目、中欄一般市售（灰、淡化）、右欄 CBM588 整欄浮起成白卡（品牌漸層表頭＋勾選），
      視線自然落在右欄。表格註跟著表格一起保留。往上疊入雙重優勢（大圓弧右上角、藍色調柔影）。
+     2026-12 使用者指示：一般市售欄拿掉左側「－」記號；CBM588 表頭英文小字 MIYAIRI 588 → MIYARISAN（裝飾字，非文案全集內容）；勾勾改成全站一致的桃紅漸層底＋白勾。
      < 768：改成每個比較項目一張小卡（項目名在上，下方兩欄並排：一般市售／CBM588） -->
 <section class="cbm-compare" id="compare">
   <div class="container cbm-compare__inner">
@@ -390,43 +423,43 @@
           <tr>
             <th scope="col" class="compare__corner">比較項目</th>
             <th scope="col" class="compare__other">一般市售益生菌</th>
-            <th scope="col" class="compare__cbm"><span class="compare__cbm-head"><span class="compare__cbm-en" aria-hidden="true">MIYAIRI 588</span>CBM588 宮入菌</span></th>
+            <th scope="col" class="compare__cbm"><span class="compare__cbm-head"><span class="compare__cbm-en" aria-hidden="true">MIYARISAN</span>CBM588 宮入菌</span></th>
           </tr>
         </thead>
         <tbody>
           <tr>
             <th scope="row">菌株精確度</th>
-            <td class="compare__other" data-label="一般市售益生菌"><span class="compare__mark compare__mark--no" aria-hidden="true"></span>多為菌種層級，批次差異大</td>
+            <td class="compare__other" data-label="一般市售益生菌">多為菌種層級，批次差異大</td>
             <td class="compare__cbm" data-label="CBM588 宮入菌"><span class="compare__mark" aria-hidden="true"><svg><use href="#i-tick"/></svg></span>精確到菌株層級，可追溯試驗</td>
           </tr>
           <tr>
             <th scope="row">耐酸</th>
-            <td class="compare__other" data-label="一般市售益生菌"><span class="compare__mark compare__mark--no" aria-hidden="true"></span>普遍無法通過空腹胃酸，需藉由食物中和胃酸</td>
+            <td class="compare__other" data-label="一般市售益生菌">普遍無法通過空腹胃酸，需藉由食物中和胃酸</td>
             <td class="compare__cbm" data-label="CBM588 宮入菌"><span class="compare__mark" aria-hidden="true"><svg><use href="#i-tick"/></svg></span>pH 1.4 強胃酸下仍可存活</td>
           </tr>
           <tr>
             <th scope="row">產生酪酸</th>
-            <td class="compare__other" data-label="一般市售益生菌"><span class="compare__mark compare__mark--no" aria-hidden="true"></span>主要產乳酸，不具酪酸功能</td>
+            <td class="compare__other" data-label="一般市售益生菌">主要產乳酸，不具酪酸功能</td>
             <td class="compare__cbm" data-label="CBM588 宮入菌"><span class="compare__mark" aria-hidden="true"><svg><use href="#i-tick"/></svg></span>大量產生酪酸，結腸黏膜主要能量</td>
           </tr>
           <tr>
             <th scope="row">抗生素同服</th>
-            <td class="compare__other" data-label="一般市售益生菌"><span class="compare__mark compare__mark--no" aria-hidden="true"></span>必須間隔服用，活性易受損，療程易中斷</td>
+            <td class="compare__other" data-label="一般市售益生菌">必須間隔服用，活性易受損，療程易中斷</td>
             <td class="compare__cbm" data-label="CBM588 宮入菌"><span class="compare__mark" aria-hidden="true"><svg><use href="#i-tick"/></svg></span>可同時服用，療程中不失效，簡化服藥流程</td>
           </tr>
           <tr>
             <th scope="row">保存條件</th>
-            <td class="compare__other" data-label="一般市售益生菌"><span class="compare__mark compare__mark--no" aria-hidden="true"></span>多需冷藏，低溫保存</td>
+            <td class="compare__other" data-label="一般市售益生菌">多需冷藏，低溫保存</td>
             <td class="compare__cbm" data-label="CBM588 宮入菌"><span class="compare__mark" aria-hidden="true"><svg><use href="#i-tick"/></svg></span>室溫穩定，無需冷藏</td>
           </tr>
           <tr>
             <th scope="row">促進好菌</th>
-            <td class="compare__other" data-label="一般市售益生菌"><span class="compare__mark compare__mark--no" aria-hidden="true"></span>因品牌而異</td>
+            <td class="compare__other" data-label="一般市售益生菌">因品牌而異</td>
             <td class="compare__cbm" data-label="CBM588 宮入菌"><span class="compare__mark" aria-hidden="true"><svg><use href="#i-tick"/></svg></span>促進腸道 A 菌 / B 菌增殖</td>
           </tr>
           <tr>
             <th scope="row">醫療研究基礎</th>
-            <td class="compare__other" data-label="一般市售益生菌"><span class="compare__mark compare__mark--no" aria-hidden="true"></span>文獻品質參差，多為基礎食品研究</td>
+            <td class="compare__other" data-label="一般市售益生菌">文獻品質參差，多為基礎食品研究</td>
             <td class="compare__cbm" data-label="CBM588 宮入菌"><span class="compare__mark" aria-hidden="true"><svg><use href="#i-tick"/></svg></span>半世紀以上的醫學實證，多科別臨床驗證</td>
           </tr>
         </tbody>

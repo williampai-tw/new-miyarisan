@@ -14,8 +14,8 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chiron+GoRound+TC:wght@400;700;900&family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@600;700;900&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap">
 
-  <script type="module" crossorigin src="/new-miyarisan/assets/main-l8SpykWC.js"></script>
-  <link rel="stylesheet" crossorigin href="/new-miyarisan/assets/main-DBk5bD3t.css">
+  <script type="module" crossorigin src="/new-miyarisan/assets/main-nw-5MZJr.js"></script>
+  <link rel="stylesheet" crossorigin href="/new-miyarisan/assets/main-DNFjSBYy.css">
 </head>
 <body>
   <!-- ==========================================================
@@ -29,7 +29,18 @@
       <stop offset="0" stop-color="#BB0138"/>
       <stop offset="1" stop-color="#E5368D"/>
     </linearGradient>
+    <!-- 警告用深橘黃漸層（＝ tokens --c-warn-1 → --c-warn-2；SVG 內不能用 CSS 變數，改色要一起改） -->
+    <linearGradient id="grad-warn" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F5A50A"/>
+      <stop offset="1" stop-color="#DC5A0C"/>
+    </linearGradient>
   </defs>
+
+  <!-- 警告：圓角實心三角＋白色驚嘆號（FAQ 網路販售警示） -->
+  <symbol id="i-warning" viewBox="0 0 24 24">
+    <path fill="url(#grad-warn)" d="M10.27 3.1a2 2 0 0 1 3.46 0l8.5 14.9A2 2 0 0 1 20.5 21h-17a2 2 0 0 1-1.73-3l8.5-14.9z"/>
+    <path fill="none" stroke="#fff" stroke-linecap="round" style="stroke-width:calc(var(--ic-sw,1.8) * 1.2)" d="M12 9v4.6 M12 17.3h.01"/>
+  </symbol>
 
   <!-- 日本：富士山＋旭日（強調「日本」形象，用於日本原廠製造） -->
   <symbol id="i-japan" viewBox="0 0 24 24">
@@ -94,6 +105,36 @@
   <symbol id="i-thermo" viewBox="0 0 24 24">
     <path fill="url(#grad-brand)" d="M12 1.8a3.4 3.4 0 0 1 3.4 3.4v8.3a5.4 5.4 0 1 1-6.8 0V5.2A3.4 3.4 0 0 1 12 1.8z"/>
     <path fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" style="stroke-width:var(--ic-sw,1.8)" d="M12 6.4v8.4 M12 17.6h.01"/>
+  </symbol>
+
+  <!-- 湯匙＋粉末（NGP 存活比較圖「吃下去」） -->
+  <symbol id="i-spoon" viewBox="0 0 24 24">
+    <ellipse fill="url(#grad-brand)" cx="8.6" cy="15" rx="6.6" ry="4.6" transform="rotate(-28 8.6 15)"/>
+    <path fill="none" stroke="url(#grad-brand)" stroke-linecap="round" stroke-width="2.6" d="M13.4 11.6 21 4.4"/>
+    <path fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" style="stroke-width:var(--ic-sw,1.8)" d="M5 15.6c1.6-2.4 4.4-3.8 7.2-3.6 M12.4 4.6h.01 M15.2 2.8h.01 M10.2 2.4h.01"/>
+  </symbol>
+
+  <!-- 腸道：大腸外框＋小腸盤繞線（NGP 存活比較圖「腸道」） -->
+  <symbol id="i-gut" viewBox="0 0 24 24">
+    <path fill="url(#grad-brand)" d="M6.2 2.6h11.6a3.4 3.4 0 0 1 3.4 3.4v9.2a6.2 6.2 0 0 1-6.2 6.2h-1.4v-1.2a1.6 1.6 0 0 0-3.2 0v1.2H9A6.2 6.2 0 0 1 2.8 15.2V6a3.4 3.4 0 0 1 3.4-3.4z"/>
+    <path fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" style="stroke-width:var(--ic-sw,1.8)" d="M7.2 7.4h9.4a1.7 1.7 0 0 1 0 3.4H7.4a1.7 1.7 0 0 0 0 3.4h9.2a1.7 1.7 0 0 1 0 3.4"/>
+  </symbol>
+
+  <!-- 地圖定位點（購買通路：藥局地址） -->
+  <symbol id="i-pin" viewBox="0 0 24 24">
+    <path fill="url(#grad-brand)" d="M12 1.8a7.6 7.6 0 0 1 7.6 7.6c0 5.2-5.6 10.8-6.8 12a1.1 1.1 0 0 1-1.6 0c-1.2-1.2-6.8-6.8-6.8-12A7.6 7.6 0 0 1 12 1.8z"/>
+    <circle fill="none" stroke="#fff" cx="12" cy="9.4" r="2.6" style="stroke-width:var(--ic-sw,1.8)"/>
+  </symbol>
+
+  <!-- 電話（購買通路：藥局電話） -->
+  <symbol id="i-phone" viewBox="0 0 24 24">
+    <path fill="url(#grad-brand)" d="M7.2 2.2c.6 0 1.1.4 1.3 1l1.1 3.6c.2.6 0 1.2-.5 1.6L7.4 9.8a12.6 12.6 0 0 0 6.8 6.8l1.4-1.7c.4-.5 1-.7 1.6-.5l3.6 1.1c.6.2 1 .7 1 1.3v3a2 2 0 0 1-2.1 2C10.4 21.2 2.8 13.6 2.2 4.3a2 2 0 0 1 2-2.1z"/>
+  </symbol>
+
+  <!-- 商店（購買通路：連鎖通路卡） -->
+  <symbol id="i-store" viewBox="0 0 24 24">
+    <path fill="url(#grad-brand)" d="M4.6 2.8h14.8l2.2 5.6a3.2 3.2 0 0 1-5.4 2.6 3.2 3.2 0 0 1-4.2 0 3.2 3.2 0 0 1-4.2 0 3.2 3.2 0 0 1-5.4-2.6z M4.2 12.6a4.8 4.8 0 0 0 3.6-.4 4.8 4.8 0 0 0 4.2 0 4.8 4.8 0 0 0 4.2 0 4.8 4.8 0 0 0 3.6.4V20a1.4 1.4 0 0 1-1.4 1.4H5.6A1.4 1.4 0 0 1 4.2 20z"/>
+    <path fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" style="stroke-width:var(--ic-sw,1.8)" d="M10 21.2v-4a2 2 0 0 1 4 0v4"/>
   </symbol>
 
   <!-- 純線條勾勾（顏色、粗細由使用處的 CSS stroke 決定） -->
@@ -171,13 +212,14 @@
 
 
   <main>
-    <!-- 首頁 Hero｜文案：文案全集 2.1｜圖位：hero/bn-beach、bn-sofa（背景輪播，2026-11 換圖，原 bn-home1~3）、product-box-bm -->
+    <!-- 首頁 Hero｜文案：文案全集 2.1｜圖位：hero/bn-beach、bn-pottery、bn-sofa（背景輪播，2026-11 換圖，原 bn-home1~3；2026-12 依使用者指示第 2 張加入陶藝夫妻 bn-pottery）、product-box-bm -->
 <section class="home-hero">
   <!-- 背景輪播：增減 <img> 即可增減張數，第一張要帶 is-active；data-interval＝每張停留毫秒；
        data-fx＝過場依序輪流（wipe-up 往上刷／circle 圓心擴散／diagonal 斜向刷開，樣式在 hero.css）；
        過場和張數無關：只有兩張時三種過場仍會依序輪流（第 1 次換 wipe-up、第 2 次 circle、第 3 次 diagonal…） -->
   <div class="home-hero__bg" aria-hidden="true" data-slideshow data-interval="6000" data-fx="wipe-up circle diagonal">
     <picture><source type="image/webp" srcset="/new-miyarisan/assets/bn-beach-BOaHJpJX.webp"><img class="home-hero__slide is-active" src="/new-miyarisan/assets/bn-beach-C5Wd2W9L.jpg" alt="" fetchpriority="high"></picture>
+    <picture><source type="image/webp" srcset="/new-miyarisan/assets/bn-pottery-DAv8rpK1.webp"><img class="home-hero__slide" src="/new-miyarisan/assets/bn-pottery-Cnp3XXCZ.jpg" alt="" decoding="async"></picture>
     <picture><source type="image/webp" srcset="/new-miyarisan/assets/bn-sofa-DV0Kd7Ap.webp"><img class="home-hero__slide" src="/new-miyarisan/assets/bn-sofa-utWdWYw_.jpg" alt="" decoding="async"></picture>
   </div>
 
@@ -285,7 +327,7 @@
      每包的變數：--sx/--sy 起點、--fx/--fy 終點（left/top，單位 cqw）、--r0/--r1 起訖旋轉（deg）、--d 開始延遲（0～1） -->
 <div class="pack-stack" role="img" aria-label="妙利散 BM 產品包裝與內容物" data-pack-stack>
   <div class="pack-stack__shadow" aria-hidden="true"></div>
-  <picture><source type="image/webp" srcset="/new-miyarisan/assets/pack-large-EZof9qDq.webp"><img class="pack-stack__large" src="/new-miyarisan/assets/pack-large-BP_WQuV5.png" alt="" width="720" height="826" loading="lazy" decoding="async"></picture>
+  <picture><source type="image/webp" srcset="/new-miyarisan/assets/pack-large-DbzrnRnH.webp"><img class="pack-stack__large" src="/new-miyarisan/assets/pack-large-D109dDd_.png" alt="" width="720" height="695" loading="lazy" decoding="async"></picture>
 
   <div class="pack-stack__sachets" aria-hidden="true">
     <!-- 第 1 排（最上）：藏進盒子 -->
@@ -313,7 +355,8 @@
           <h2 class="h2"><span class="text-grad">妙利散<sup class="reg">®</sup></span> 醫療級益生菌<br>研究實證平衡腸道菌群</h2>
         </div>
         <hr class="home-solution__rule">
-        <p class="lead">好的益生菌，關鍵在菌株。每個人需求不同，選對菌株才會有效。妙利散採用日本獨家 CBM588 宮入菌株，80 年以上臨床驗證，有效調整腸道環境。</p>
+        <!-- 依使用者指示（2026-12）：「才會有效。」後斷行，「妙利散」不拆行 -->
+        <p class="lead">好的益生菌，關鍵在菌株。每個人需求不同，選對菌株才會有效。<br><span class="nowrap">妙利散</span>採用日本獨家 CBM588 宮入菌株，80 年以上臨床驗證，有效調整腸道環境。</p>
       </div>
     </div>
 
